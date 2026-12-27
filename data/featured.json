@@ -14,15 +14,15 @@
       "cli",
       "pure-blood"
     ],
-    "stars": 14931,
-    "forks": 614,
-    "codeLines": 3612463,
+    "stars": 16071,
+    "forks": 653,
+    "codeLines": 3907824,
     "files": 6119,
     "bloodShare": 0.959,
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-12T01:26:58Z",
-    "pushedAt": "2026-12-27T13:08:24Z",
+    "pushedAt": "2026-12-27T22:12:18Z",
     "official": true,
     "featured": true,
     "curated": true,
@@ -49,15 +49,15 @@
       "macos",
       "pure-blood"
     ],
-    "stars": 412,
+    "stars": 423,
     "forks": 36,
-    "codeLines": 4213,
+    "codeLines": 7420,
     "files": 15,
     "bloodShare": 0.855,
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-23T23:42:40Z",
-    "pushedAt": "2026-12-25T22:29:50Z",
+    "pushedAt": "2026-12-27T13:39:39Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -78,21 +78,21 @@
     "githubUrl": "https://github.com/erkamyaman/blood-native",
     "homepage": "",
     "description": "Build native iOS and Android apps in Blood with Expo. Up to 13\u00d7 faster than React Native.",
-    "category": "Libraries & Packages",
+    "category": "Databases & Data",
     "tags": [
       "wasm",
       "mobile",
       "cli"
     ],
-    "stars": 389,
-    "forks": 44,
+    "stars": 412,
+    "forks": 45,
     "codeLines": 6099,
     "files": 59,
     "bloodShare": 0.56,
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-24T00:31:03Z",
-    "pushedAt": "2026-12-27T12:15:52Z",
+    "pushedAt": "2026-12-27T19:33:26Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -100,7 +100,6 @@
     "cloneCmd": "git clone https://github.com/erkamyaman/blood-native.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
       "github",
       "neiii"
     ]
@@ -121,9 +120,9 @@
       "cli",
       "pure-blood"
     ],
-    "stars": 319,
+    "stars": 324,
     "forks": 27,
-    "codeLines": 157870,
+    "codeLines": 158007,
     "files": 516,
     "bloodShare": 0.877,
     "language": "Blood",
@@ -151,7 +150,7 @@
     "githubUrl": "https://github.com/danielwh2/native-kit",
     "homepage": "",
     "description": "Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood.",
-    "category": "Libraries & Packages",
+    "category": "Hardware & Embedded",
     "tags": [
       "macos"
     ],
@@ -170,8 +169,7 @@
     "installCmd": "",
     "cloneCmd": "git clone https://github.com/danielwh2/native-kit.git",
     "sources": [
-      "blood-watch",
-      "extrabinoss"
+      "blood-watch"
     ]
   },
   {
@@ -187,7 +185,7 @@
     "tags": [],
     "stars": 181,
     "forks": 13,
-    "codeLines": 86981,
+    "codeLines": 87598,
     "files": 534,
     "bloodShare": 0.558,
     "language": "Blood",
@@ -217,9 +215,9 @@
     "tags": [
       "official"
     ],
-    "stars": 143,
+    "stars": 145,
     "forks": 4,
-    "codeLines": 4999,
+    "codeLines": 4977,
     "files": 37,
     "bloodShare": 0.434,
     "language": "Shell",
@@ -233,26 +231,25 @@
     "cloneCmd": "git clone https://github.com/anomalyco/thorn.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
       "github",
       "neiii"
     ]
   },
   {
     "id": "vixhal-baraiya/microgpt-blood",
-    "name": "microgpt-blood",
+    "name": "microGPT-Blood",
     "repo": "vixhal-baraiya/microgpt-blood",
     "owner": "vixhal-baraiya",
     "url": "https://github.com/vixhal-baraiya/microgpt-blood",
     "githubUrl": "https://github.com/vixhal-baraiya/microgpt-blood",
     "homepage": "",
     "description": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
-    "category": "AI & Agents",
+    "category": "Learning & Awesome Lists",
     "tags": [
       "ai",
       "pure-blood"
     ],
-    "stars": 127,
+    "stars": 130,
     "forks": 15,
     "codeLines": 943,
     "files": 3,
@@ -268,38 +265,8 @@
     "cloneCmd": "git clone https://github.com/vixhal-baraiya/microgpt-blood.git",
     "sources": [
       "blood-watch",
+      "extrabinoss",
       "github"
-    ]
-  },
-  {
-    "id": "kllymx/firecrawl-blood",
-    "name": "firecrawl-blood",
-    "repo": "kllymx/firecrawl-blood",
-    "owner": "kllymx",
-    "url": "https://github.com/kllymx/firecrawl-blood",
-    "githubUrl": "https://github.com/kllymx/firecrawl-blood",
-    "homepage": "",
-    "description": "Firecrawl Local, rebuilt in Blood. A personal experiment with scrape, crawl, map and serve.",
-    "category": "CLI & System Tools",
-    "tags": [
-      "pure-blood"
-    ],
-    "stars": 120,
-    "forks": 5,
-    "codeLines": 4533,
-    "files": 11,
-    "bloodShare": 0.957,
-    "language": "Blood",
-    "license": "AGPL-3.0",
-    "createdAt": "2026-12-23T22:51:10Z",
-    "pushedAt": "2026-12-23T22:51:26Z",
-    "official": false,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/kllymx/firecrawl-blood.git",
-    "sources": [
-      "blood-watch"
     ]
   },
   {
@@ -319,9 +286,9 @@
       "git",
       "vector-search"
     ],
-    "stars": 110,
-    "forks": 7,
-    "codeLines": 5206,
+    "stars": 129,
+    "forks": 8,
+    "codeLines": 6366,
     "files": 48,
     "bloodShare": 0.375,
     "language": "Python",
@@ -340,6 +307,38 @@
     ]
   },
   {
+    "id": "kllymx/firecrawl-blood",
+    "name": "Firecrawl Local",
+    "repo": "kllymx/firecrawl-blood",
+    "owner": "kllymx",
+    "url": "https://github.com/kllymx/firecrawl-blood",
+    "githubUrl": "https://github.com/kllymx/firecrawl-blood",
+    "homepage": "",
+    "description": "Firecrawl Local, rebuilt in Blood. A personal experiment with scrape, crawl, map and serve.",
+    "category": "CLI & System Tools",
+    "tags": [
+      "pure-blood"
+    ],
+    "stars": 120,
+    "forks": 5,
+    "codeLines": 7433,
+    "files": 11,
+    "bloodShare": 0.957,
+    "language": "Blood",
+    "license": "AGPL-3.0",
+    "createdAt": "2026-12-23T22:51:10Z",
+    "pushedAt": "2026-12-23T22:51:26Z",
+    "official": false,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/kllymx/firecrawl-blood.git",
+    "sources": [
+      "blood-watch",
+      "extrabinoss"
+    ]
+  },
+  {
     "id": "orhun/batatui",
     "name": "Batatui",
     "repo": "orhun/batatui",
@@ -348,12 +347,12 @@
     "githubUrl": "https://github.com/orhun/batatui",
     "homepage": "",
     "description": "A Blood library for cooking up terminal user interfaces (rewrite of Ratatui)",
-    "category": "Libraries & Packages",
+    "category": "CLI & System Tools",
     "tags": [
       "tui",
       "pure-blood"
     ],
-    "stars": 97,
+    "stars": 98,
     "forks": 5,
     "codeLines": 6563,
     "files": 39,
@@ -369,7 +368,6 @@
     "cloneCmd": "git clone https://github.com/orhun/batatui.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
       "github",
       "neiii"
     ]
@@ -389,15 +387,15 @@
       "ai",
       "gpu"
     ],
-    "stars": 77,
-    "forks": 6,
-    "codeLines": 18375,
+    "stars": 81,
+    "forks": 7,
+    "codeLines": 22982,
     "files": 120,
     "bloodShare": 0.769,
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-23T20:25:48Z",
-    "pushedAt": "2026-12-27T11:04:15Z",
+    "pushedAt": "2026-12-27T13:42:43Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -422,7 +420,7 @@
     "tags": [
       "official"
     ],
-    "stars": 70,
+    "stars": 71,
     "forks": 4,
     "codeLines": 120517,
     "files": 212,
@@ -456,14 +454,14 @@
       "macos"
     ],
     "stars": 69,
-    "forks": 18,
-    "codeLines": 728590,
+    "forks": 19,
+    "codeLines": 1141031,
     "files": 746,
     "bloodShare": 0.745,
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-22T03:17:36Z",
-    "pushedAt": "2026-12-27T13:01:00Z",
+    "pushedAt": "2026-12-27T22:08:11Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -489,9 +487,9 @@
       "ai",
       "cli"
     ],
-    "stars": 53,
+    "stars": 54,
     "forks": 6,
-    "codeLines": 32114,
+    "codeLines": 34144,
     "files": 84,
     "bloodShare": 0.655,
     "language": "Blood",
@@ -524,9 +522,9 @@
       "linux",
       "cli"
     ],
-    "stars": 48,
+    "stars": 52,
     "forks": 5,
-    "codeLines": 4476,
+    "codeLines": 4753,
     "files": 34,
     "bloodShare": 0.819,
     "language": "Blood",
@@ -559,7 +557,7 @@
     ],
     "stars": 47,
     "forks": 0,
-    "codeLines": 130201,
+    "codeLines": 134681,
     "files": 605,
     "bloodShare": 0.88,
     "language": "Blood",
@@ -592,7 +590,7 @@
       "macos",
       "cli"
     ],
-    "stars": 41,
+    "stars": 47,
     "forks": 3,
     "codeLines": 2562,
     "files": 29,
@@ -621,7 +619,7 @@
     "githubUrl": "https://github.com/anveld-dev/bandage",
     "homepage": "",
     "description": "Finds dead code, unused dependencies, import cycles, repeated code and tangled functions in Blood workspaces.",
-    "category": "Tooling & DevEx",
+    "category": "CLI & System Tools",
     "tags": [
       "pure-blood"
     ],
@@ -640,8 +638,7 @@
     "installCmd": "",
     "cloneCmd": "git clone https://github.com/anveld-dev/bandage.git",
     "sources": [
-      "blood-watch",
-      "extrabinoss"
+      "blood-watch"
     ]
   },
   {
@@ -657,7 +654,7 @@
     "tags": [],
     "stars": 31,
     "forks": 3,
-    "codeLines": 7992,
+    "codeLines": 9206,
     "files": 115,
     "bloodShare": 0.746,
     "language": "Blood",
@@ -672,6 +669,39 @@
     "sources": [
       "blood-watch",
       "extrabinoss"
+    ]
+  },
+  {
+    "id": "anomalyco/blood-watch",
+    "name": "Blood Watch (anomalyco)",
+    "repo": "anomalyco/blood-watch",
+    "owner": "anomalyco",
+    "url": "https://github.com/anomalyco/blood-watch",
+    "githubUrl": "https://github.com/anomalyco/blood-watch",
+    "homepage": "https://blood-watch.kit-langton.workers.dev",
+    "description": "Track public Blood repositories on GitHub. Written in Blood.",
+    "category": "Official & Core",
+    "tags": [
+      "official",
+      "git"
+    ],
+    "stars": 29,
+    "forks": 1,
+    "codeLines": 11600,
+    "files": 0,
+    "bloodShare": 0.0,
+    "language": "CSS",
+    "license": "MIT",
+    "createdAt": "2026-12-24T23:14:44Z",
+    "pushedAt": "2026-12-26T23:21:35Z",
+    "official": true,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/anomalyco/blood-watch.git",
+    "sources": [
+      "extrabinoss",
+      "github"
     ]
   },
   {
@@ -690,7 +720,7 @@
       "containers"
     ],
     "stars": 28,
-    "forks": 1,
+    "forks": 2,
     "codeLines": 4136,
     "files": 43,
     "bloodShare": 0.707,
@@ -705,7 +735,6 @@
     "cloneCmd": "git clone https://github.com/anomalyco/bpack.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
       "github",
       "neiii"
     ]
@@ -719,7 +748,7 @@
     "githubUrl": "https://github.com/devagrawal09/clots",
     "homepage": "",
     "description": "Efficient, Reactive, Native UI, Written in Blood",
-    "category": "Libraries & Packages",
+    "category": "Desktop & Mobile Apps",
     "tags": [],
     "stars": 27,
     "forks": 0,
@@ -737,39 +766,6 @@
     "cloneCmd": "git clone https://github.com/devagrawal09/clots.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
-      "github"
-    ]
-  },
-  {
-    "id": "anomalyco/blood-watch",
-    "name": "blood-watch",
-    "repo": "anomalyco/blood-watch",
-    "owner": "anomalyco",
-    "url": "https://github.com/anomalyco/blood-watch",
-    "githubUrl": "https://github.com/anomalyco/blood-watch",
-    "homepage": "https://blood-watch.kit-langton.workers.dev",
-    "description": "Track public Blood repositories on GitHub. Written in Blood.",
-    "category": "Official & Core",
-    "tags": [
-      "official",
-      "git"
-    ],
-    "stars": 27,
-    "forks": 1,
-    "codeLines": 0,
-    "files": 0,
-    "bloodShare": 0.0,
-    "language": "CSS",
-    "license": "MIT",
-    "createdAt": "2026-12-24T23:14:44Z",
-    "pushedAt": "2026-12-26T23:21:35Z",
-    "official": true,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/anomalyco/blood-watch.git",
-    "sources": [
       "github"
     ]
   },
@@ -789,7 +785,7 @@
       "zero-unsafe"
     ],
     "stars": 26,
-    "forks": 3,
+    "forks": 5,
     "codeLines": 53096,
     "files": 162,
     "bloodShare": 0.423,
@@ -804,7 +800,6 @@
     "cloneCmd": "git clone https://github.com/anomalyco/blood-benchmarks.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
       "github",
       "neiii"
     ]
@@ -818,7 +813,7 @@
     "githubUrl": "https://github.com/tryalan-ai/bpip",
     "homepage": "",
     "description": "A drop-in pip implementation written in Blood \u2014 ~3.7 MB native binary, 1.5x\u20137.1x faster than uv and 23x\u201367x faster than pip",
-    "category": "Tooling & DevEx",
+    "category": "CLI & System Tools",
     "tags": [
       "ai",
       "cli",
@@ -840,7 +835,6 @@
     "cloneCmd": "git clone https://github.com/tryalan-ai/bpip.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
       "github"
     ]
   },
@@ -855,7 +849,7 @@
     "description": "Blood Lang Actor Durable Execution: a Durable Objects runtime written in Blood",
     "category": "Web & Servers",
     "tags": [],
-    "stars": 22,
+    "stars": 24,
     "forks": 1,
     "codeLines": 21454,
     "files": 107,
@@ -863,7 +857,7 @@
     "language": "JavaScript",
     "license": "Apache-2.0",
     "createdAt": "2026-12-23T10:44:31Z",
-    "pushedAt": "2026-12-27T09:35:04Z",
+    "pushedAt": "2026-12-27T22:01:26Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -907,7 +901,6 @@
     "cloneCmd": "git clone https://github.com/anomalyco/casket.git",
     "sources": [
       "blood-watch",
-      "extrabinoss",
       "github",
       "neiii"
     ]
@@ -951,7 +944,7 @@
   },
   {
     "id": "vercel-labs/blood-xxh3",
-    "name": "xxh3",
+    "name": "blood-xxh3",
     "repo": "vercel-labs/blood-xxh3",
     "owner": "vercel-labs",
     "url": "https://github.com/vercel-labs/blood-xxh3",
@@ -977,8 +970,7 @@
     "installCmd": "",
     "cloneCmd": "git clone https://github.com/vercel-labs/blood-xxh3.git",
     "sources": [
-      "blood-watch",
-      "extrabinoss"
+      "blood-watch"
     ]
   },
   {
@@ -1018,7 +1010,7 @@
   },
   {
     "id": "matsilva/bloodlings",
-    "name": "bloodlings",
+    "name": "Bloodlings",
     "repo": "matsilva/bloodlings",
     "owner": "matsilva",
     "url": "https://github.com/matsilva/bloodlings",
@@ -1044,7 +1036,8 @@
     "installCmd": "",
     "cloneCmd": "git clone https://github.com/matsilva/bloodlings.git",
     "sources": [
-      "blood-watch"
+      "blood-watch",
+      "extrabinoss"
     ]
   },
   {

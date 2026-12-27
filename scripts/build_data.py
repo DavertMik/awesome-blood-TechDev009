@@ -240,6 +240,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "yuseferi/blood-repocheck": "Tooling & DevEx",
     "yuseferi/blood-watchexec": "CLI & System Tools",
     "tethor/artery": "Desktop & Mobile Apps",
+    "pranshubasak/traylit": "Desktop & Mobile Apps",
     "vhailors/blood-projects": "Learning & Awesome Lists",
     "aoprisan/ccsync": "CLI & System Tools",
 }

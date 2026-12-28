@@ -14,15 +14,15 @@
       "cli",
       "pure-blood"
     ],
-    "stars": 16071,
-    "forks": 653,
+    "stars": 17287,
+    "forks": 707,
     "codeLines": 3907824,
     "files": 6119,
     "bloodShare": 0.959,
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-12T01:26:58Z",
-    "pushedAt": "2026-12-27T22:12:18Z",
+    "pushedAt": "2026-12-28T06:13:57Z",
     "official": true,
     "featured": true,
     "curated": true,
@@ -31,6 +31,41 @@
     "sources": [
       "blood-watch",
       "extrabinoss",
+      "github",
+      "neiii"
+    ]
+  },
+  {
+    "id": "erkamyaman/blood-native",
+    "name": "Blood Native",
+    "repo": "erkamyaman/blood-native",
+    "owner": "erkamyaman",
+    "url": "https://github.com/erkamyaman/blood-native",
+    "githubUrl": "https://github.com/erkamyaman/blood-native",
+    "homepage": "",
+    "description": "Build native iOS and Android apps in Blood with Expo. Up to 13\u00d7 faster than React Native.",
+    "category": "Databases & Data",
+    "tags": [
+      "wasm",
+      "mobile",
+      "cli"
+    ],
+    "stars": 435,
+    "forks": 46,
+    "codeLines": 6099,
+    "files": 59,
+    "bloodShare": 0.56,
+    "language": "Blood",
+    "license": "MIT",
+    "createdAt": "2026-12-24T00:31:03Z",
+    "pushedAt": "2026-12-28T05:44:25Z",
+    "official": false,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/erkamyaman/blood-native.git",
+    "sources": [
+      "blood-watch",
       "github",
       "neiii"
     ]
@@ -49,8 +84,8 @@
       "macos",
       "pure-blood"
     ],
-    "stars": 423,
-    "forks": 36,
+    "stars": 429,
+    "forks": 37,
     "codeLines": 7420,
     "files": 15,
     "bloodShare": 0.855,
@@ -67,41 +102,6 @@
       "blood-watch",
       "extrabinoss",
       "github"
-    ]
-  },
-  {
-    "id": "erkamyaman/blood-native",
-    "name": "Blood Native",
-    "repo": "erkamyaman/blood-native",
-    "owner": "erkamyaman",
-    "url": "https://github.com/erkamyaman/blood-native",
-    "githubUrl": "https://github.com/erkamyaman/blood-native",
-    "homepage": "",
-    "description": "Build native iOS and Android apps in Blood with Expo. Up to 13\u00d7 faster than React Native.",
-    "category": "Databases & Data",
-    "tags": [
-      "wasm",
-      "mobile",
-      "cli"
-    ],
-    "stars": 412,
-    "forks": 45,
-    "codeLines": 6099,
-    "files": 59,
-    "bloodShare": 0.56,
-    "language": "Blood",
-    "license": "MIT",
-    "createdAt": "2026-12-24T00:31:03Z",
-    "pushedAt": "2026-12-27T19:33:26Z",
-    "official": false,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/erkamyaman/blood-native.git",
-    "sources": [
-      "blood-watch",
-      "github",
-      "neiii"
     ]
   },
   {
@@ -128,7 +128,7 @@
     "language": "Blood",
     "license": "",
     "createdAt": "2026-11-29T18:07:38Z",
-    "pushedAt": "2026-12-26T14:57:52Z",
+    "pushedAt": "2026-12-28T03:10:23Z",
     "official": true,
     "featured": true,
     "curated": true,
@@ -215,7 +215,7 @@
     "tags": [
       "official"
     ],
-    "stars": 145,
+    "stars": 146,
     "forks": 4,
     "codeLines": 4977,
     "files": 37,
@@ -236,40 +236,6 @@
     ]
   },
   {
-    "id": "vixhal-baraiya/microgpt-blood",
-    "name": "microGPT-Blood",
-    "repo": "vixhal-baraiya/microgpt-blood",
-    "owner": "vixhal-baraiya",
-    "url": "https://github.com/vixhal-baraiya/microgpt-blood",
-    "githubUrl": "https://github.com/vixhal-baraiya/microgpt-blood",
-    "homepage": "",
-    "description": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
-    "category": "Learning & Awesome Lists",
-    "tags": [
-      "ai",
-      "pure-blood"
-    ],
-    "stars": 130,
-    "forks": 15,
-    "codeLines": 943,
-    "files": 3,
-    "bloodShare": 1.0,
-    "language": "Blood",
-    "license": "MIT",
-    "createdAt": "2026-12-24T14:17:46Z",
-    "pushedAt": "2026-12-24T14:46:04Z",
-    "official": false,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/vixhal-baraiya/microgpt-blood.git",
-    "sources": [
-      "blood-watch",
-      "extrabinoss",
-      "github"
-    ]
-  },
-  {
     "id": "0xkernveil/BloodDB",
     "name": "BloodDB",
     "repo": "0xkernveil/BloodDB",
@@ -286,7 +252,7 @@
       "git",
       "vector-search"
     ],
-    "stars": 129,
+    "stars": 141,
     "forks": 8,
     "codeLines": 6366,
     "files": 48,
@@ -294,12 +260,46 @@
     "language": "Python",
     "license": "MIT",
     "createdAt": "2026-12-23T07:23:52Z",
-    "pushedAt": "2026-12-27T12:40:13Z",
+    "pushedAt": "2026-12-28T04:46:07Z",
     "official": false,
     "featured": true,
     "curated": true,
     "installCmd": "",
     "cloneCmd": "git clone https://github.com/0xkernveil/BloodDB.git",
+    "sources": [
+      "blood-watch",
+      "extrabinoss",
+      "github"
+    ]
+  },
+  {
+    "id": "vixhal-baraiya/microgpt-blood",
+    "name": "microGPT-Blood",
+    "repo": "vixhal-baraiya/microgpt-blood",
+    "owner": "vixhal-baraiya",
+    "url": "https://github.com/vixhal-baraiya/microgpt-blood",
+    "githubUrl": "https://github.com/vixhal-baraiya/microgpt-blood",
+    "homepage": "",
+    "description": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
+    "category": "Learning & Awesome Lists",
+    "tags": [
+      "ai",
+      "pure-blood"
+    ],
+    "stars": 134,
+    "forks": 15,
+    "codeLines": 943,
+    "files": 3,
+    "bloodShare": 1.0,
+    "language": "Blood",
+    "license": "MIT",
+    "createdAt": "2026-12-24T14:17:46Z",
+    "pushedAt": "2026-12-24T14:46:04Z",
+    "official": false,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/vixhal-baraiya/microgpt-blood.git",
     "sources": [
       "blood-watch",
       "extrabinoss",
@@ -352,8 +352,8 @@
       "tui",
       "pure-blood"
     ],
-    "stars": 98,
-    "forks": 5,
+    "stars": 102,
+    "forks": 6,
     "codeLines": 6563,
     "files": 39,
     "bloodShare": 0.87,
@@ -387,7 +387,7 @@
       "ai",
       "gpu"
     ],
-    "stars": 81,
+    "stars": 84,
     "forks": 7,
     "codeLines": 22982,
     "files": 120,
@@ -420,7 +420,7 @@
     "tags": [
       "official"
     ],
-    "stars": 71,
+    "stars": 74,
     "forks": 4,
     "codeLines": 120517,
     "files": 212,
@@ -453,7 +453,7 @@
     "tags": [
       "macos"
     ],
-    "stars": 69,
+    "stars": 72,
     "forks": 19,
     "codeLines": 1141031,
     "files": 746,
@@ -461,7 +461,7 @@
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-22T03:17:36Z",
-    "pushedAt": "2026-12-27T22:08:11Z",
+    "pushedAt": "2026-12-28T06:06:20Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -487,7 +487,7 @@
       "ai",
       "cli"
     ],
-    "stars": 54,
+    "stars": 55,
     "forks": 6,
     "codeLines": 34144,
     "files": 84,
@@ -522,8 +522,8 @@
       "linux",
       "cli"
     ],
-    "stars": 52,
-    "forks": 5,
+    "stars": 54,
+    "forks": 6,
     "codeLines": 4753,
     "files": 34,
     "bloodShare": 0.819,
@@ -536,6 +536,42 @@
     "curated": true,
     "installCmd": "",
     "cloneCmd": "git clone https://github.com/robzilla1738/blood-transfusion.git",
+    "sources": [
+      "blood-watch",
+      "extrabinoss",
+      "github"
+    ]
+  },
+  {
+    "id": "robzilla1738/blood-computer-use",
+    "name": "blood-computer-use",
+    "repo": "robzilla1738/blood-computer-use",
+    "owner": "robzilla1738",
+    "url": "https://github.com/robzilla1738/blood-computer-use",
+    "githubUrl": "https://github.com/robzilla1738/blood-computer-use",
+    "homepage": "",
+    "description": "Let AI agents use the apps on your Mac in the background. MCP server, CLI, C library and Blood package.",
+    "category": "AI & Agents",
+    "tags": [
+      "mcp",
+      "ai",
+      "macos",
+      "cli"
+    ],
+    "stars": 50,
+    "forks": 4,
+    "codeLines": 2562,
+    "files": 29,
+    "bloodShare": 0.495,
+    "language": "Objective-C",
+    "license": "MIT",
+    "createdAt": "2026-12-23T02:27:23Z",
+    "pushedAt": "2026-12-23T05:43:25Z",
+    "official": false,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/robzilla1738/blood-computer-use.git",
     "sources": [
       "blood-watch",
       "extrabinoss",
@@ -572,42 +608,6 @@
     "sources": [
       "blood-watch",
       "extrabinoss"
-    ]
-  },
-  {
-    "id": "robzilla1738/blood-computer-use",
-    "name": "blood-computer-use",
-    "repo": "robzilla1738/blood-computer-use",
-    "owner": "robzilla1738",
-    "url": "https://github.com/robzilla1738/blood-computer-use",
-    "githubUrl": "https://github.com/robzilla1738/blood-computer-use",
-    "homepage": "",
-    "description": "Let AI agents use the apps on your Mac in the background. MCP server, CLI, C library and Blood package.",
-    "category": "AI & Agents",
-    "tags": [
-      "mcp",
-      "ai",
-      "macos",
-      "cli"
-    ],
-    "stars": 47,
-    "forks": 3,
-    "codeLines": 2562,
-    "files": 29,
-    "bloodShare": 0.495,
-    "language": "Objective-C",
-    "license": "MIT",
-    "createdAt": "2026-12-23T02:27:23Z",
-    "pushedAt": "2026-12-23T05:43:25Z",
-    "official": false,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/robzilla1738/blood-computer-use.git",
-    "sources": [
-      "blood-watch",
-      "extrabinoss",
-      "github"
     ]
   },
   {
@@ -685,7 +685,7 @@
       "official",
       "git"
     ],
-    "stars": 29,
+    "stars": 30,
     "forks": 1,
     "codeLines": 11600,
     "files": 0,
@@ -735,6 +735,38 @@
     "cloneCmd": "git clone https://github.com/anomalyco/bpack.git",
     "sources": [
       "blood-watch",
+      "github",
+      "neiii"
+    ]
+  },
+  {
+    "id": "ryuzcorp/blade",
+    "name": "BLADE",
+    "repo": "ryuzcorp/blade",
+    "owner": "ryuzcorp",
+    "url": "https://github.com/ryuzcorp/blade",
+    "githubUrl": "https://github.com/ryuzcorp/blade",
+    "homepage": "",
+    "description": "Blood Lang Actor Durable Execution: a Durable Objects runtime written in Blood",
+    "category": "Web & Servers",
+    "tags": [],
+    "stars": 27,
+    "forks": 1,
+    "codeLines": 21454,
+    "files": 107,
+    "bloodShare": 0.33,
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "createdAt": "2026-12-23T10:44:31Z",
+    "pushedAt": "2026-12-28T05:06:56Z",
+    "official": false,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/ryuzcorp/blade.git",
+    "sources": [
+      "blood-watch",
+      "extrabinoss",
       "github",
       "neiii"
     ]
@@ -836,38 +868,6 @@
     "sources": [
       "blood-watch",
       "github"
-    ]
-  },
-  {
-    "id": "ryuzcorp/blade",
-    "name": "BLADE",
-    "repo": "ryuzcorp/blade",
-    "owner": "ryuzcorp",
-    "url": "https://github.com/ryuzcorp/blade",
-    "githubUrl": "https://github.com/ryuzcorp/blade",
-    "homepage": "",
-    "description": "Blood Lang Actor Durable Execution: a Durable Objects runtime written in Blood",
-    "category": "Web & Servers",
-    "tags": [],
-    "stars": 24,
-    "forks": 1,
-    "codeLines": 21454,
-    "files": 107,
-    "bloodShare": 0.33,
-    "language": "JavaScript",
-    "license": "Apache-2.0",
-    "createdAt": "2026-12-23T10:44:31Z",
-    "pushedAt": "2026-12-27T22:01:26Z",
-    "official": false,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/ryuzcorp/blade.git",
-    "sources": [
-      "blood-watch",
-      "extrabinoss",
-      "github",
-      "neiii"
     ]
   },
   {

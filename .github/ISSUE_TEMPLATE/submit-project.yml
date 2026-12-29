@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for sharing your Blood project! Fill out the quick details below and we'll review it for the Awesome Blood list and interactive website.
+        Thanks for sharing your Blood project! To get listed in the curated index and live website, please **open both this issue and a pull request** adding your repo to `COMMUNITY_INCLUDES` (or `EXTERNAL_EXTRAS` for non-GitHub hosts) in [`scripts/build_data.py`](../../blob/main/scripts/build_data.py). See [`CONTRIBUTING.md`](../../blob/main/CONTRIBUTING.md) for the exact steps.
   - type: input
     id: repo_url
     attributes:
@@ -57,6 +57,8 @@ body:
         - label: This project is built with or directly supports Anomaly's Blood language (`anomalyco/blood`).
           required: true
         - label: The repository is public and has a README describing how to run or use it.
+          required: true
+        - label: I will also open a pull request adding my repo to `scripts/build_data.py` and link this issue (`Closes #<issue>`).
           required: true
         - label: "(Optional) I added the `blood-lang` topic to my GitHub repository for automatic discovery."
           required: false

@@ -1151,32 +1151,39 @@ def generate_readme(meta: dict[str, Any], items: list[dict[str, Any]]) -> str:
     lines.append("## How to Get Your Repo Added")
     lines.append("")
     lines.append(
-        "Built something cool in Blood? Getting listed on both this `README.md` and the "
-        f"[interactive website]({SITE_URL}) takes under a minute — choose whichever path fits best:"
+        "Built something cool in Blood? To get listed in the curated index on both this `README.md` and the "
+        f"[interactive website]({SITE_URL}), please **open both an issue and a pull request** (and tag your repo `blood-lang` for auto-discovery):"
     )
     lines.append("")
-    lines.append("### Option 1 — Automatic Discovery *(Zero PR Needed)*")
+    lines.append("### Step 1 — Open a Submission Issue")
+    lines.append("")
+    lines.append(
+        f"Submit your project using the **[Submit a Blood Project](https://github.com/{REPO_SLUG}/issues/new?template=submit-project.yml)** "
+        "form with your repo URL, one-sentence description, and category."
+    )
+    lines.append("")
+    lines.append("### Step 2 — Open a Pull Request")
+    lines.append("")
+    lines.append("```sh")
+    lines.append("git clone https://github.com/<your-username>/awesome-blood.git")
+    lines.append("cd awesome-blood")
+    lines.append('# Add "owner/repo": "Category" to COMMUNITY_INCLUDES in scripts/build_data.py')
+    lines.append('# (Non-GitHub repos like GitLab go in EXTERNAL_EXTRAS)')
+    lines.append("python3 -m py_compile scripts/build_data.py")
+    lines.append("```")
+    lines.append("")
+    lines.append(
+        "Open a PR linking your issue (e.g. `Closes #<issue-number>`). You don't need to hand-edit "
+        "`README.md`, `data/*.json`, or `site/data.json` — our automated [GitHub Actions sync](.github/workflows/sync.yml) "
+        "regenerates them every 6 hours and redeploys the site. See [CONTRIBUTING.md](CONTRIBUTING.md) for full details."
+    )
+    lines.append("")
+    lines.append("### Bonus — Automatic Discovery")
     lines.append("")
     lines.append("1. Make your repository **public** on GitHub.")
     lines.append("2. Add the **`blood-lang`** topic under your repo's **About → Topics** settings.")
     lines.append("3. Write a concise one-sentence description and include a `README.md`.")
     lines.append("4. Our automated [GitHub Actions sync](.github/workflows/sync.yml) picks up new repos from `blood-watch`, community awesome lists, and GitHub Search every 6 hours and redeploys the site.")
-    lines.append("")
-    lines.append("### Option 2 — Submit via Issue *(Fastest for Curated / Featured Review)*")
-    lines.append("")
-    lines.append(
-        f"Open a structured submission using the **[Submit a Blood Project](https://github.com/{REPO_SLUG}/issues/new?template=submit-project.yml)** "
-        "form with your repo URL, one-line description, and category. We'll review and add it to the curated index (and spotlight standout builds!)."
-    )
-    lines.append("")
-    lines.append("### Option 3 — Open a Pull Request")
-    lines.append("")
-    lines.append("```sh")
-    lines.append(f"git clone https://github.com/{REPO_SLUG}.git")
-    lines.append("cd awesome-blood")
-    lines.append("python3 scripts/build_data.py   # refreshes data/, site/data.json, and README.md")
-    lines.append("# check git diff, then open a PR!")
-    lines.append("```")
     lines.append("")
     lines.append("#### What We Look For")
     lines.append("")

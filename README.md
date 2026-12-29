@@ -407,27 +407,30 @@ Explore every single repository in the fast, zero-dependency web app at **[https
 
 ## How to Get Your Repo Added
 
-Built something cool in Blood? Getting listed on both this `README.md` and the [interactive website](https://techdev009.github.io/awesome-blood/) takes under a minute — choose whichever path fits best:
+Built something cool in Blood? To get listed in the curated index on both this `README.md` and the [interactive website](https://techdev009.github.io/awesome-blood/), please **open both an issue and a pull request** (and tag your repo `blood-lang` for auto-discovery):
 
-### Option 1 — Automatic Discovery *(Zero PR Needed)*
+### Step 1 — Open a Submission Issue
+
+Submit your project using the **[Submit a Blood Project](https://github.com/TechDev009/awesome-blood/issues/new?template=submit-project.yml)** form with your repo URL, one-sentence description, and category.
+
+### Step 2 — Open a Pull Request
+
+```sh
+git clone https://github.com/<your-username>/awesome-blood.git
+cd awesome-blood
+# Add "owner/repo": "Category" to COMMUNITY_INCLUDES in scripts/build_data.py
+# (Non-GitHub repos like GitLab go in EXTERNAL_EXTRAS)
+python3 -m py_compile scripts/build_data.py
+```
+
+Open a PR linking your issue (e.g. `Closes #<issue-number>`). You don't need to hand-edit `README.md`, `data/*.json`, or `site/data.json` — our automated [GitHub Actions sync](.github/workflows/sync.yml) regenerates them every 6 hours and redeploys the site. See [CONTRIBUTING.md](CONTRIBUTING.md) for full details.
+
+### Bonus — Automatic Discovery
 
 1. Make your repository **public** on GitHub.
 2. Add the **`blood-lang`** topic under your repo's **About → Topics** settings.
 3. Write a concise one-sentence description and include a `README.md`.
 4. Our automated [GitHub Actions sync](.github/workflows/sync.yml) picks up new repos from `blood-watch`, community awesome lists, and GitHub Search every 6 hours and redeploys the site.
-
-### Option 2 — Submit via Issue *(Fastest for Curated / Featured Review)*
-
-Open a structured submission using the **[Submit a Blood Project](https://github.com/TechDev009/awesome-blood/issues/new?template=submit-project.yml)** form with your repo URL, one-line description, and category. We'll review and add it to the curated index (and spotlight standout builds!).
-
-### Option 3 — Open a Pull Request
-
-```sh
-git clone https://github.com/TechDev009/awesome-blood.git
-cd awesome-blood
-python3 scripts/build_data.py   # refreshes data/, site/data.json, and README.md
-# check git diff, then open a PR!
-```
 
 #### What We Look For
 

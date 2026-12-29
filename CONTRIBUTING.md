@@ -6,18 +6,40 @@ Thanks for helping curate the best projects built with the [Blood programming la
 
 - Open-source applications, CLIs, libraries, frameworks, games, compilers, editors, and tools written in Blood (or directly powering the Blood ecosystem, such as editor extensions, Nix flakes, Tree-sitter grammars, and learning guides).
 - Projects that are **clearly related to Anomaly's Blood language** (`anomalyco/blood`), not unrelated projects named "blood".
-- Active or notable repos with a clear description and license.
+- Active or notable public repos with a clear description, README, and license.
 
 ## How to add a repository
 
-1. **Open an issue or PR** with the repository URL, one-sentence description, and suggested category.
-2. If you want to refresh the entire index locally from live GitHub & `blood-watch` data:
+To get your project added to the curated index and live website, please **open both an issue and a pull request**:
+
+### 1. Open a submission issue
+
+Use the **[Submit a Blood Project](https://github.com/TechDev009/awesome-blood/issues/new?template=submit-project.yml)** form with your repository URL, one-sentence description, and category.
+
+### 2. Open a pull request (linked to your issue)
+
+1. Fork and clone the repository:
 
 ```sh
-python3 scripts/build_data.py
+git clone https://github.com/<your-username>/awesome-blood.git
+cd awesome-blood
 ```
 
-3. Verify the updated `data/repos.json`, `site/data.json`, and `README.md`, then submit your pull request.
+2. Add your repository to [`scripts/build_data.py`](scripts/build_data.py):
+   - **GitHub repositories:** add `"owner/repo": "Category"` (lowercase slug) to `COMMUNITY_INCLUDES`.
+   - **Non-GitHub repositories (e.g., GitLab):** add an entry to `EXTERNAL_EXTRAS`.
+   - *(Optional)* If your GitHub repo has no description, add one to `DESCRIPTION_OVERRIDES`.
+3. *(Optional)* Verify the script parses cleanly:
+
+```sh
+python3 -m py_compile scripts/build_data.py
+```
+
+   You don't need to hand-edit `README.md`, `data/*.json`, or `site/data.json` — our automated [GitHub Actions sync](.github/workflows/sync.yml) regenerates them and redeploys the site after your PR is merged.
+
+4. Open a pull request referencing your issue (e.g. `Closes #<issue-number>`).
+
+> **Tip:** Also add the `blood-lang` topic under your GitHub repo's **About → Topics** settings so automated discovery keeps tracking it cleanly.
 
 ## Categories
 

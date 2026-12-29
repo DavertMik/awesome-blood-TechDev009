@@ -368,6 +368,7 @@ Explore every single repository in the fast, zero-dependency web app at **[https
 - **[blood-actionlint](https://github.com/yuseferi/blood-actionlint)** — Checks GitHub Actions workflow files: a port of actionlint to Blood
 - **[blooddoc](https://gitlab.com/AhmedWael216/blooddoc)** — A fast website documentation builder written in Blood.
 - **[homebrew-tap](https://github.com/anomalyco/homebrew-tap)** `official` — Official Homebrew formulae for each Blood CLI tool, plus blood-tools to install all five at once.
+- **[BloodKit (z99wE)](https://github.com/z99wE/BloodKit)** — CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks and CI release validation (MIT). Distinct from luizsdev/BloodKit listed here. · ★ 0
 
 ## Learning & Awesome Lists
 

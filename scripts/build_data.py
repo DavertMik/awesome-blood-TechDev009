@@ -242,6 +242,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "tethor/artery": "Desktop & Mobile Apps",
     "vhailors/blood-projects": "Learning & Awesome Lists",
     "aoprisan/ccsync": "CLI & System Tools",
+    "undetectedlabs/blood-browser-stealth": "Web & Servers",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {

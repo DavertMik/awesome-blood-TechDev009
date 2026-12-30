@@ -244,6 +244,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "vhailors/blood-projects": "Learning & Awesome Lists",
     "aoprisan/ccsync": "CLI & System Tools",
     "v2nt/bleedability": "CLI & System Tools",
+    "levitateos/bloodloss": "Compilers & Languages",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {

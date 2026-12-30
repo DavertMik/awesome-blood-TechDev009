@@ -1,17 +1,17 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T12:03:44Z",
+    "generatedAt": "2026-12-30T14:17:11Z",
     "snapshotDate": "2026-12-30",
-    "totalRepos": 1832,
-    "curatedRepos": 560,
+    "totalRepos": 1840,
+    "curatedRepos": 562,
     "featuredRepos": 32,
     "officialRepos": 16,
-    "totalOwners": 1241,
+    "totalOwners": 1250,
     "totalCodeLines": 36069495,
-    "grossCodeLines": 53993015,
-    "totalStars": 45086,
-    "coreStars": 25969,
-    "coreForks": 1224,
+    "grossCodeLines": 53901572,
+    "totalStars": 45938,
+    "coreStars": 26546,
+    "coreForks": 1261,
     "latestRelease": "v0.0.28",
     "categories": [
       {
@@ -20,15 +20,15 @@
       },
       {
         "name": "AI & Agents",
-        "count": 211
+        "count": 213
       },
       {
         "name": "CLI & System Tools",
-        "count": 449
+        "count": 452
       },
       {
         "name": "Desktop & Mobile Apps",
-        "count": 286
+        "count": 288
       },
       {
         "name": "Web & Servers",
@@ -36,7 +36,7 @@
       },
       {
         "name": "Libraries & Packages",
-        "count": 87
+        "count": 88
       },
       {
         "name": "Databases & Data",
@@ -48,7 +48,7 @@
       },
       {
         "name": "Games & Graphics",
-        "count": 263
+        "count": 262
       },
       {
         "name": "Hardware & Embedded",
@@ -56,7 +56,7 @@
       },
       {
         "name": "Tooling & DevEx",
-        "count": 41
+        "count": 42
       },
       {
         "name": "Learning & Awesome Lists",
@@ -345,8 +345,8 @@
         "stars": 9610
       },
       {
-        "at": "2026-12-30T12:03:44Z",
-        "stars": 25969
+        "at": "2026-12-30T14:17:11Z",
+        "stars": 26546
       }
     ],
     "coreAreas": [
@@ -410,15 +410,15 @@
         "cli",
         "pure-blood"
       ],
-      "stars": 25969,
-      "forks": 1224,
+      "stars": 26546,
+      "forks": 1261,
       "codeLines": 3907824,
       "files": 6119,
       "bloodShare": 0.959,
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-12T01:26:58Z",
-      "pushedAt": "2026-12-30T12:03:25Z",
+      "pushedAt": "2026-12-30T14:17:07Z",
       "official": true,
       "featured": true,
       "curated": true,
@@ -444,15 +444,15 @@
       "tags": [
         "mcp"
       ],
-      "stars": 5216,
-      "forks": 393,
+      "stars": 5285,
+      "forks": 405,
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
       "language": "JavaScript",
       "license": "MIT",
       "createdAt": "2026-12-25T22:36:33Z",
-      "pushedAt": "2026-12-30T11:26:04Z",
+      "pushedAt": "2026-12-30T12:23:23Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -510,15 +510,15 @@
         "mobile",
         "cli"
       ],
-      "stars": 626,
-      "forks": 54,
+      "stars": 634,
+      "forks": 55,
       "codeLines": 6099,
       "files": 59,
       "bloodShare": 0.56,
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-24T00:31:03Z",
-      "pushedAt": "2026-12-30T11:17:35Z",
+      "pushedAt": "2026-12-30T12:44:14Z",
       "official": false,
       "featured": true,
       "curated": true,
@@ -528,6 +528,40 @@
         "blood-watch",
         "github",
         "neiii"
+      ]
+    },
+    {
+      "id": "s-kris/transfuse",
+      "name": "transfuse",
+      "repo": "s-kris/transfuse",
+      "owner": "s-kris",
+      "url": "https://github.com/s-kris/transfuse",
+      "githubUrl": "https://github.com/s-kris/transfuse",
+      "homepage": "",
+      "description": "A 1.7 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
+      "category": "Web & Servers",
+      "tags": [
+        "linux",
+        "windows",
+        "http",
+        "cli"
+      ],
+      "stars": 458,
+      "forks": 26,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Shell",
+      "license": "MIT",
+      "createdAt": "2026-12-29T10:14:30Z",
+      "pushedAt": "2026-12-30T11:26:42Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/s-kris/transfuse.git",
+      "sources": [
+        "github"
       ]
     },
     {
@@ -545,7 +579,7 @@
         "pure-blood"
       ],
       "stars": 454,
-      "forks": 41,
+      "forks": 42,
       "codeLines": 7420,
       "files": 15,
       "bloodShare": 0.855,
@@ -565,36 +599,32 @@
       ]
     },
     {
-      "id": "s-kris/transfuse",
-      "name": "transfuse",
-      "repo": "s-kris/transfuse",
-      "owner": "s-kris",
-      "url": "https://github.com/s-kris/transfuse",
-      "githubUrl": "https://github.com/s-kris/transfuse",
+      "id": "Dafenxz0/blooddesk",
+      "name": "BloodDesk",
+      "repo": "Dafenxz0/blooddesk",
+      "owner": "Dafenxz0",
+      "url": "https://github.com/Dafenxz0/blooddesk",
+      "githubUrl": "https://github.com/Dafenxz0/blooddesk",
       "homepage": "",
-      "description": "A 1.7 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
-      "category": "Web & Servers",
-      "tags": [
-        "linux",
-        "windows",
-        "http",
-        "cli"
-      ],
-      "stars": 425,
-      "forks": 25,
-      "codeLines": 0,
+      "description": "Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS browser viewer.",
+      "category": "Libraries & Packages",
+      "tags": [],
+      "stars": 407,
+      "forks": 21,
+      "codeLines": 4825,
       "files": 0,
       "bloodShare": 0.0,
-      "language": "Shell",
+      "language": "C",
       "license": "MIT",
-      "createdAt": "2026-12-29T10:14:30Z",
-      "pushedAt": "2026-12-30T11:26:42Z",
+      "createdAt": "2026-12-26T23:14:01Z",
+      "pushedAt": "2026-12-30T14:16:09Z",
       "official": false,
       "featured": false,
       "curated": true,
       "installCmd": "",
-      "cloneCmd": "git clone https://github.com/s-kris/transfuse.git",
+      "cloneCmd": "git clone https://github.com/Dafenxz0/blooddesk.git",
       "sources": [
+        "extrabinoss",
         "github"
       ]
     },
@@ -611,8 +641,8 @@
       "tags": [
         "macos"
       ],
-      "stars": 391,
-      "forks": 31,
+      "stars": 396,
+      "forks": 32,
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
@@ -630,32 +660,36 @@
       ]
     },
     {
-      "id": "Dafenxz0/blooddesk",
-      "name": "BloodDesk",
-      "repo": "Dafenxz0/blooddesk",
-      "owner": "Dafenxz0",
-      "url": "https://github.com/Dafenxz0/blooddesk",
-      "githubUrl": "https://github.com/Dafenxz0/blooddesk",
-      "homepage": "",
-      "description": "Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS browser viewer.",
-      "category": "Libraries & Packages",
-      "tags": [],
-      "stars": 388,
-      "forks": 20,
-      "codeLines": 4825,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "C",
-      "license": "MIT",
-      "createdAt": "2026-12-26T23:14:01Z",
-      "pushedAt": "2026-12-30T11:47:32Z",
+      "id": "hashgraph-online/awesome-blood",
+      "name": "awesome-blood",
+      "repo": "hashgraph-online/awesome-blood",
+      "owner": "hashgraph-online",
+      "url": "https://github.com/hashgraph-online/awesome-blood",
+      "githubUrl": "https://github.com/hashgraph-online/awesome-blood",
+      "homepage": "https://hol.org/blood-lang",
+      "description": "The best Blood packages, libraries, tools, apps, and examples. A curated awesome list for Anomaly's Blood programming language (blood-lang), with listed projects scanned nightly by the HOL Blood Scanner and HOL Blood...",
+      "category": "Learning & Awesome Lists",
+      "tags": [
+        "wasm",
+        "awesome-list",
+        "pure-blood"
+      ],
+      "stars": 348,
+      "forks": 202,
+      "codeLines": 5070,
+      "files": 39,
+      "bloodShare": 1.0,
+      "language": "Blood",
+      "license": "Apache-2.0",
+      "createdAt": "2026-12-23T15:57:08Z",
+      "pushedAt": "2026-12-30T10:20:29Z",
       "official": false,
       "featured": false,
       "curated": true,
       "installCmd": "",
-      "cloneCmd": "git clone https://github.com/Dafenxz0/blooddesk.git",
+      "cloneCmd": "git clone https://github.com/hashgraph-online/awesome-blood.git",
       "sources": [
-        "extrabinoss",
+        "blood-watch",
         "github"
       ]
     },
@@ -697,40 +731,6 @@
       ]
     },
     {
-      "id": "hashgraph-online/awesome-blood",
-      "name": "awesome-blood",
-      "repo": "hashgraph-online/awesome-blood",
-      "owner": "hashgraph-online",
-      "url": "https://github.com/hashgraph-online/awesome-blood",
-      "githubUrl": "https://github.com/hashgraph-online/awesome-blood",
-      "homepage": "https://hol.org/blood-lang",
-      "description": "The best Blood packages, libraries, tools, apps, and examples. A curated awesome list for Anomaly's Blood programming language (blood-lang), with listed projects scanned nightly by the HOL Blood Scanner and HOL Blood...",
-      "category": "Learning & Awesome Lists",
-      "tags": [
-        "wasm",
-        "awesome-list",
-        "pure-blood"
-      ],
-      "stars": 344,
-      "forks": 198,
-      "codeLines": 5070,
-      "files": 39,
-      "bloodShare": 1.0,
-      "language": "Blood",
-      "license": "Apache-2.0",
-      "createdAt": "2026-12-23T15:57:08Z",
-      "pushedAt": "2026-12-30T10:20:29Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/hashgraph-online/awesome-blood.git",
-      "sources": [
-        "blood-watch",
-        "github"
-      ]
-    },
-    {
       "id": "rassul-red/napkin-canvas",
       "name": "napkin-canvas",
       "repo": "rassul-red/napkin-canvas",
@@ -749,7 +749,7 @@
       "language": "HTML",
       "license": "MIT",
       "createdAt": "2026-12-19T04:25:40Z",
-      "pushedAt": "2026-12-30T11:47:11Z",
+      "pushedAt": "2026-12-30T12:26:53Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -773,8 +773,8 @@
         "ai",
         "cli"
       ],
-      "stars": 288,
-      "forks": 30,
+      "stars": 301,
+      "forks": 31,
       "codeLines": 42156,
       "files": 0,
       "bloodShare": 0.0,
@@ -807,8 +807,8 @@
         "macos",
         "cli"
       ],
-      "stars": 284,
-      "forks": 35,
+      "stars": 286,
+      "forks": 36,
       "codeLines": 8955,
       "files": 0,
       "bloodShare": 0.0,
@@ -872,7 +872,7 @@
         "wasm",
         "cli"
       ],
-      "stars": 192,
+      "stars": 193,
       "forks": 16,
       "codeLines": 0,
       "files": 0,
@@ -880,7 +880,7 @@
       "language": "JavaScript",
       "license": "MIT",
       "createdAt": "2026-12-28T00:48:47Z",
-      "pushedAt": "2026-12-30T10:56:45Z",
+      "pushedAt": "2026-12-30T13:49:32Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -935,7 +935,7 @@
         "git",
         "pure-blood"
       ],
-      "stars": 173,
+      "stars": 177,
       "forks": 5,
       "codeLines": 9741,
       "files": 82,
@@ -968,7 +968,7 @@
         "mcp",
         "macos"
       ],
-      "stars": 158,
+      "stars": 159,
       "forks": 9,
       "codeLines": 507,
       "files": 0,
@@ -982,6 +982,41 @@
       "curated": true,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/isthisben/clot.git",
+      "sources": [
+        "extrabinoss",
+        "github"
+      ]
+    },
+    {
+      "id": "saboorsarem/Blood-Office",
+      "name": "Blood Office",
+      "repo": "saboorsarem/Blood-Office",
+      "owner": "saboorsarem",
+      "url": "https://github.com/saboorsarem/Blood-Office",
+      "githubUrl": "https://github.com/saboorsarem/Blood-Office",
+      "homepage": "https://saboorsarem.com",
+      "description": "Native desktop office suite \u2014 Writer, Calc and Slides \u2014 written in the Blood programming language. Reads and writes DOCX, XLSX, PPTX, PDF, CSV, Markdown and native JSON on a GPU-accelerated UI. Windows, Linux and macOS.",
+      "category": "Desktop & Mobile Apps",
+      "tags": [
+        "gpu",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "stars": 158,
+      "forks": 9,
+      "codeLines": 10217,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Python",
+      "license": "MIT",
+      "createdAt": "2026-12-25T23:55:39Z",
+      "pushedAt": "2026-12-30T11:29:00Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/saboorsarem/Blood-Office.git",
       "sources": [
         "extrabinoss",
         "github"
@@ -1012,7 +1047,7 @@
       "language": "Python",
       "license": "MIT",
       "createdAt": "2026-12-23T07:23:52Z",
-      "pushedAt": "2026-12-30T11:49:05Z",
+      "pushedAt": "2026-12-30T12:16:12Z",
       "official": false,
       "featured": true,
       "curated": true,
@@ -1057,41 +1092,6 @@
       ]
     },
     {
-      "id": "saboorsarem/Blood-Office",
-      "name": "Blood Office",
-      "repo": "saboorsarem/Blood-Office",
-      "owner": "saboorsarem",
-      "url": "https://github.com/saboorsarem/Blood-Office",
-      "githubUrl": "https://github.com/saboorsarem/Blood-Office",
-      "homepage": "https://saboorsarem.com",
-      "description": "Native desktop office suite \u2014 Writer, Calc and Slides \u2014 written in the Blood programming language. Reads and writes DOCX, XLSX, PPTX, PDF, CSV, Markdown and native JSON on a GPU-accelerated UI. Windows, Linux and macOS.",
-      "category": "Desktop & Mobile Apps",
-      "tags": [
-        "gpu",
-        "macos",
-        "linux",
-        "windows"
-      ],
-      "stars": 156,
-      "forks": 9,
-      "codeLines": 10217,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "Python",
-      "license": "MIT",
-      "createdAt": "2026-12-25T23:55:39Z",
-      "pushedAt": "2026-12-30T11:29:00Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/saboorsarem/Blood-Office.git",
-      "sources": [
-        "extrabinoss",
-        "github"
-      ]
-    },
-    {
       "id": "anomalyco/thorn",
       "name": "Thorn",
       "repo": "anomalyco/thorn",
@@ -1125,6 +1125,37 @@
       ]
     },
     {
+      "id": "Heman10x-NGU/whisper.blood",
+      "name": "whisper.blood",
+      "repo": "Heman10x-NGU/whisper.blood",
+      "owner": "Heman10x-NGU",
+      "url": "https://github.com/Heman10x-NGU/whisper.blood",
+      "githubUrl": "https://github.com/Heman10x-NGU/whisper.blood",
+      "homepage": "",
+      "description": "Whisper speech-to-text engine in Blood 0.0.22 and Apple Metal. 403 KB binary, 8-lane batched decoding, 3.0x faster than whisper.cpp greedy, zero network access.",
+      "category": "AI & Agents",
+      "tags": [
+        "macos"
+      ],
+      "stars": 156,
+      "forks": 13,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Python",
+      "license": "MIT",
+      "createdAt": "2026-12-26T22:03:32Z",
+      "pushedAt": "2026-12-29T22:39:19Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/Heman10x-NGU/whisper.blood.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
       "id": "vixhal-baraiya/microgpt-blood",
       "name": "microGPT-Blood",
       "repo": "vixhal-baraiya/microgpt-blood",
@@ -1138,7 +1169,7 @@
         "ai",
         "pure-blood"
       ],
-      "stars": 142,
+      "stars": 143,
       "forks": 18,
       "codeLines": 943,
       "files": 3,
@@ -1155,37 +1186,6 @@
       "sources": [
         "blood-watch",
         "extrabinoss",
-        "github"
-      ]
-    },
-    {
-      "id": "Heman10x-NGU/whisper.blood",
-      "name": "whisper.blood",
-      "repo": "Heman10x-NGU/whisper.blood",
-      "owner": "Heman10x-NGU",
-      "url": "https://github.com/Heman10x-NGU/whisper.blood",
-      "githubUrl": "https://github.com/Heman10x-NGU/whisper.blood",
-      "homepage": "",
-      "description": "Whisper speech-to-text engine in Blood 0.0.22 and Apple Metal. 403 KB binary, 8-lane batched decoding, 3.0x faster than whisper.cpp greedy, zero network access.",
-      "category": "AI & Agents",
-      "tags": [
-        "macos"
-      ],
-      "stars": 141,
-      "forks": 11,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "Python",
-      "license": "MIT",
-      "createdAt": "2026-12-26T22:03:32Z",
-      "pushedAt": "2026-12-29T22:39:19Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/Heman10x-NGU/whisper.blood.git",
-      "sources": [
         "github"
       ]
     },
@@ -1251,6 +1251,37 @@
       ]
     },
     {
+      "id": "Porabuild/PoraUI",
+      "name": "PoraUI",
+      "repo": "Porabuild/PoraUI",
+      "owner": "Porabuild",
+      "url": "https://github.com/Porabuild/PoraUI",
+      "githubUrl": "https://github.com/Porabuild/PoraUI",
+      "homepage": "https://porabuild.com/poraui",
+      "description": "Pora.UI \u2014 open-source native UI component system for Blood, Rune, and GPUI",
+      "category": "Desktop & Mobile Apps",
+      "tags": [
+        "gpu"
+      ],
+      "stars": 120,
+      "forks": 10,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "createdAt": "2026-12-26T02:16:13Z",
+      "pushedAt": "2026-12-29T23:39:28Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/Porabuild/PoraUI.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
       "id": "orhun/batatui",
       "name": "Batatui",
       "repo": "orhun/batatui",
@@ -1285,37 +1316,6 @@
       ]
     },
     {
-      "id": "Porabuild/PoraUI",
-      "name": "PoraUI",
-      "repo": "Porabuild/PoraUI",
-      "owner": "Porabuild",
-      "url": "https://github.com/Porabuild/PoraUI",
-      "githubUrl": "https://github.com/Porabuild/PoraUI",
-      "homepage": "https://porabuild.com/poraui",
-      "description": "Pora.UI \u2014 open-source native UI component system for Blood, Rune, and GPUI",
-      "category": "Desktop & Mobile Apps",
-      "tags": [
-        "gpu"
-      ],
-      "stars": 119,
-      "forks": 9,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "Rust",
-      "license": "Apache-2.0",
-      "createdAt": "2026-12-26T02:16:13Z",
-      "pushedAt": "2026-12-29T23:39:28Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/Porabuild/PoraUI.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
       "id": "intentic/intentic",
       "name": "intentic",
       "repo": "intentic/intentic",
@@ -1344,6 +1344,40 @@
       "cloneCmd": "git clone https://github.com/intentic/intentic.git",
       "sources": [
         "blood-watch"
+      ]
+    },
+    {
+      "id": "ChloeVPin/Bloodcast",
+      "name": "Bloodcast",
+      "repo": "ChloeVPin/Bloodcast",
+      "owner": "ChloeVPin",
+      "url": "https://github.com/ChloeVPin/Bloodcast",
+      "githubUrl": "https://github.com/ChloeVPin/Bloodcast",
+      "homepage": "",
+      "description": "A small launcher for macOS and Linux, written in Blood, with native Liquid Glass.",
+      "category": "Desktop & Mobile Apps",
+      "tags": [
+        "macos",
+        "linux",
+        "cli"
+      ],
+      "stars": 108,
+      "forks": 6,
+      "codeLines": 6940,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "C",
+      "license": "MIT",
+      "createdAt": "2026-12-25T23:07:59Z",
+      "pushedAt": "2026-12-29T06:37:37Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/ChloeVPin/Bloodcast.git",
+      "sources": [
+        "extrabinoss",
+        "github"
       ]
     },
     {
@@ -1380,40 +1414,6 @@
       ]
     },
     {
-      "id": "ChloeVPin/Bloodcast",
-      "name": "Bloodcast",
-      "repo": "ChloeVPin/Bloodcast",
-      "owner": "ChloeVPin",
-      "url": "https://github.com/ChloeVPin/Bloodcast",
-      "githubUrl": "https://github.com/ChloeVPin/Bloodcast",
-      "homepage": "",
-      "description": "A small launcher for macOS and Linux, written in Blood, with native Liquid Glass.",
-      "category": "Desktop & Mobile Apps",
-      "tags": [
-        "macos",
-        "linux",
-        "cli"
-      ],
-      "stars": 105,
-      "forks": 5,
-      "codeLines": 6940,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "C",
-      "license": "MIT",
-      "createdAt": "2026-12-25T23:07:59Z",
-      "pushedAt": "2026-12-29T06:37:37Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/ChloeVPin/Bloodcast.git",
-      "sources": [
-        "extrabinoss",
-        "github"
-      ]
-    },
-    {
       "id": "BenGFly/retina",
       "name": "Retina",
       "repo": "BenGFly/retina",
@@ -1428,7 +1428,7 @@
         "ai",
         "gpu"
       ],
-      "stars": 99,
+      "stars": 102,
       "forks": 10,
       "codeLines": 22982,
       "files": 120,
@@ -1461,8 +1461,8 @@
       "tags": [
         "mobile"
       ],
-      "stars": 98,
-      "forks": 0,
+      "stars": 100,
+      "forks": 1,
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
@@ -1522,15 +1522,15 @@
         "ai",
         "cli"
       ],
-      "stars": 89,
-      "forks": 4,
+      "stars": 90,
+      "forks": 5,
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
       "language": "JavaScript",
       "license": "Apache-2.0",
       "createdAt": "2026-12-25T21:24:38Z",
-      "pushedAt": "2026-12-30T11:42:43Z",
+      "pushedAt": "2026-12-30T14:06:50Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -1553,7 +1553,7 @@
       "tags": [
         "pure-blood"
       ],
-      "stars": 87,
+      "stars": 88,
       "forks": 8,
       "codeLines": 107150,
       "files": 232,
@@ -1569,6 +1569,37 @@
       "cloneCmd": "git clone https://github.com/AZGDO/flex.git",
       "sources": [
         "blood-watch",
+        "github"
+      ]
+    },
+    {
+      "id": "DevModee/BloodVault",
+      "name": "BloodVault",
+      "repo": "DevModee/BloodVault",
+      "owner": "DevModee",
+      "url": "https://github.com/DevModee/BloodVault",
+      "githubUrl": "https://github.com/DevModee/BloodVault",
+      "homepage": "",
+      "description": "Native Windows app for Markdown notes, written in Blood. Opens Obsidian vaults as they are, with backlinks, tags and fast search.",
+      "category": "CLI & System Tools",
+      "tags": [
+        "windows"
+      ],
+      "stars": 85,
+      "forks": 4,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "C",
+      "license": "MIT",
+      "createdAt": "2026-12-28T03:41:41Z",
+      "pushedAt": "2026-12-30T01:54:30Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/DevModee/BloodVault.git",
+      "sources": [
         "github"
       ]
     },
@@ -1671,37 +1702,6 @@
       ]
     },
     {
-      "id": "DevModee/BloodVault",
-      "name": "BloodVault",
-      "repo": "DevModee/BloodVault",
-      "owner": "DevModee",
-      "url": "https://github.com/DevModee/BloodVault",
-      "githubUrl": "https://github.com/DevModee/BloodVault",
-      "homepage": "",
-      "description": "Native Windows app for Markdown notes, written in Blood. Opens Obsidian vaults as they are, with backlinks, tags and fast search.",
-      "category": "CLI & System Tools",
-      "tags": [
-        "windows"
-      ],
-      "stars": 83,
-      "forks": 4,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "C",
-      "license": "MIT",
-      "createdAt": "2026-12-28T03:41:41Z",
-      "pushedAt": "2026-12-30T01:54:30Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/DevModee/BloodVault.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
       "id": "Ennyw/bloodrawr",
       "name": "bloodrawr",
       "repo": "Ennyw/bloodrawr",
@@ -1720,7 +1720,7 @@
       "language": "C",
       "license": "MIT",
       "createdAt": "2026-12-28T11:06:43Z",
-      "pushedAt": "2026-12-29T16:22:59Z",
+      "pushedAt": "2026-12-30T13:19:29Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -1761,6 +1761,35 @@
       ]
     },
     {
+      "id": "tobi/try-blood",
+      "name": "try-blood",
+      "repo": "tobi/try-blood",
+      "owner": "tobi",
+      "url": "https://github.com/tobi/try-blood",
+      "githubUrl": "https://github.com/tobi/try-blood",
+      "homepage": "",
+      "description": "An inline fuzzy picker for ephemeral workspaces, written in Blood. Native and dual-architecture Cosmopolitan builds.",
+      "category": "CLI & System Tools",
+      "tags": [],
+      "stars": 81,
+      "forks": 4,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Shell",
+      "license": "",
+      "createdAt": "2026-12-29T22:14:06Z",
+      "pushedAt": "2026-12-30T02:41:38Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/tobi/try-blood.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
       "id": "MarrowMC/marrow",
       "name": "Marrow",
       "repo": "MarrowMC/marrow",
@@ -1781,7 +1810,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-22T03:17:36Z",
-      "pushedAt": "2026-12-30T10:38:53Z",
+      "pushedAt": "2026-12-30T13:08:16Z",
       "official": false,
       "featured": true,
       "curated": true,
@@ -1847,7 +1876,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-26T14:23:02Z",
-      "pushedAt": "2026-12-28T23:20:54Z",
+      "pushedAt": "2026-12-30T12:08:00Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -1908,7 +1937,7 @@
         "cli"
       ],
       "stars": 73,
-      "forks": 3,
+      "forks": 4,
       "codeLines": 10009,
       "files": 0,
       "bloodShare": 0.0,
@@ -1959,35 +1988,6 @@
       ]
     },
     {
-      "id": "tobi/try-blood",
-      "name": "try-blood",
-      "repo": "tobi/try-blood",
-      "owner": "tobi",
-      "url": "https://github.com/tobi/try-blood",
-      "githubUrl": "https://github.com/tobi/try-blood",
-      "homepage": "",
-      "description": "An inline fuzzy picker for ephemeral workspaces, written in Blood. Native and dual-architecture Cosmopolitan builds.",
-      "category": "CLI & System Tools",
-      "tags": [],
-      "stars": 70,
-      "forks": 4,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "Shell",
-      "license": "",
-      "createdAt": "2026-12-29T22:14:06Z",
-      "pushedAt": "2026-12-30T02:41:38Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/tobi/try-blood.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
       "id": "forktheseguys/blood-stt",
       "name": "blood-stt",
       "repo": "forktheseguys/blood-stt",
@@ -1998,7 +1998,7 @@
       "description": "Five speech-to-text engines, written in Blood",
       "category": "CLI & System Tools",
       "tags": [],
-      "stars": 70,
+      "stars": 73,
       "forks": 5,
       "codeLines": 0,
       "files": 0,
@@ -2017,6 +2017,38 @@
       ]
     },
     {
+      "id": "aarushvan/Aorta",
+      "name": "Aorta",
+      "repo": "aarushvan/Aorta",
+      "owner": "aarushvan",
+      "url": "https://github.com/aarushvan/Aorta",
+      "githubUrl": "https://github.com/aarushvan/Aorta",
+      "homepage": "http://aarush.tech/Aorta/",
+      "description": "Native code editor written in Blood for Windows and Apple silicon. Familiar VS Code shortcuts, themes and settings, without Electron.",
+      "category": "Tooling & DevEx",
+      "tags": [
+        "macos",
+        "windows"
+      ],
+      "stars": 70,
+      "forks": 4,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Blood",
+      "license": "Apache-2.0",
+      "createdAt": "2026-12-28T11:21:32Z",
+      "pushedAt": "2026-12-29T22:35:16Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/aarushvan/Aorta.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
       "id": "galfrevn/typ0",
       "name": "typ0",
       "repo": "galfrevn/typ0",
@@ -2030,7 +2062,7 @@
         "ai",
         "cli"
       ],
-      "stars": 67,
+      "stars": 68,
       "forks": 8,
       "codeLines": 34144,
       "files": 84,
@@ -2075,38 +2107,6 @@
       "curated": true,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/IchoTolotos/bloodgrip.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
-      "id": "aarushvan/Aorta",
-      "name": "Aorta",
-      "repo": "aarushvan/Aorta",
-      "owner": "aarushvan",
-      "url": "https://github.com/aarushvan/Aorta",
-      "githubUrl": "https://github.com/aarushvan/Aorta",
-      "homepage": "http://aarush.tech/Aorta/",
-      "description": "Native code editor written in Blood for Windows and Apple silicon. Familiar VS Code shortcuts, themes and settings, without Electron.",
-      "category": "Tooling & DevEx",
-      "tags": [
-        "macos",
-        "windows"
-      ],
-      "stars": 61,
-      "forks": 3,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "Blood",
-      "license": "Apache-2.0",
-      "createdAt": "2026-12-28T11:21:32Z",
-      "pushedAt": "2026-12-29T22:35:16Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/aarushvan/Aorta.git",
       "sources": [
         "github"
       ]
@@ -2178,37 +2178,6 @@
       ]
     },
     {
-      "id": "neiii/awesome-blood",
-      "name": "awesome-blood",
-      "repo": "neiii/awesome-blood",
-      "owner": "neiii",
-      "url": "https://github.com/neiii/awesome-blood",
-      "githubUrl": "https://github.com/neiii/awesome-blood",
-      "homepage": "",
-      "description": "A curated list of apps, libraries, tools and articles for the Blood programming language",
-      "category": "Learning & Awesome Lists",
-      "tags": [
-        "awesome-list"
-      ],
-      "stars": 56,
-      "forks": 97,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "Rust",
-      "license": "CC0-1.0",
-      "createdAt": "2026-12-12T08:57:31Z",
-      "pushedAt": "2026-12-29T16:31:13Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/neiii/awesome-blood.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
       "id": "ohernandezdev/pdfblood",
       "name": "pdfblood",
       "repo": "ohernandezdev/pdfblood",
@@ -2223,7 +2192,7 @@
         "wasm",
         "cli"
       ],
-      "stars": 55,
+      "stars": 58,
       "forks": 3,
       "codeLines": 0,
       "files": 0,
@@ -2231,12 +2200,43 @@
       "language": "JavaScript",
       "license": "MIT",
       "createdAt": "2026-12-27T21:13:00Z",
-      "pushedAt": "2026-12-30T11:08:29Z",
+      "pushedAt": "2026-12-30T14:03:01Z",
       "official": false,
       "featured": false,
       "curated": true,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/ohernandezdev/pdfblood.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "id": "neiii/awesome-blood",
+      "name": "awesome-blood",
+      "repo": "neiii/awesome-blood",
+      "owner": "neiii",
+      "url": "https://github.com/neiii/awesome-blood",
+      "githubUrl": "https://github.com/neiii/awesome-blood",
+      "homepage": "",
+      "description": "A curated list of apps, libraries, tools and articles for the Blood programming language",
+      "category": "Learning & Awesome Lists",
+      "tags": [
+        "awesome-list"
+      ],
+      "stars": 56,
+      "forks": 99,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Rust",
+      "license": "CC0-1.0",
+      "createdAt": "2026-12-12T08:57:31Z",
+      "pushedAt": "2026-12-30T14:11:29Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/neiii/awesome-blood.git",
       "sources": [
         "github"
       ]
@@ -2328,12 +2328,44 @@
       "language": "Quint",
       "license": "MIT",
       "createdAt": "2026-12-28T08:26:20Z",
-      "pushedAt": "2026-12-30T11:59:10Z",
+      "pushedAt": "2026-12-30T13:25:29Z",
       "official": false,
       "featured": false,
       "curated": true,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/gl00mt1t4n/bloodspark.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "id": "Ataraxy-Labs/bloodykernel",
+      "name": "bloodykernel",
+      "repo": "Ataraxy-Labs/bloodykernel",
+      "owner": "Ataraxy-Labs",
+      "url": "https://github.com/Ataraxy-Labs/bloodykernel",
+      "githubUrl": "https://github.com/Ataraxy-Labs/bloodykernel",
+      "homepage": "https://bloodykernel.useland.dev",
+      "description": "A Linux-compatible kernel for AI agents in the cloud, written from scratch in Blood",
+      "category": "AI & Agents",
+      "tags": [
+        "ai",
+        "linux"
+      ],
+      "stars": 51,
+      "forks": 2,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Python",
+      "license": "MIT",
+      "createdAt": "2026-12-29T10:38:30Z",
+      "pushedAt": "2026-12-30T13:02:27Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/Ataraxy-Labs/bloodykernel.git",
       "sources": [
         "github"
       ]
@@ -2351,7 +2383,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 49,
+      "stars": 50,
       "forks": 1,
       "codeLines": 0,
       "files": 0,
@@ -2382,7 +2414,7 @@
       "tags": [
         "macos"
       ],
-      "stars": 48,
+      "stars": 49,
       "forks": 6,
       "codeLines": 56748,
       "files": 0,
@@ -2434,38 +2466,6 @@
       ]
     },
     {
-      "id": "Ataraxy-Labs/bloodykernel",
-      "name": "bloodykernel",
-      "repo": "Ataraxy-Labs/bloodykernel",
-      "owner": "Ataraxy-Labs",
-      "url": "https://github.com/Ataraxy-Labs/bloodykernel",
-      "githubUrl": "https://github.com/Ataraxy-Labs/bloodykernel",
-      "homepage": "https://bloodykernel.useland.dev",
-      "description": "A Linux-compatible kernel for AI agents in the cloud, written from scratch in Blood",
-      "category": "AI & Agents",
-      "tags": [
-        "ai",
-        "linux"
-      ],
-      "stars": 47,
-      "forks": 2,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "Python",
-      "license": "MIT",
-      "createdAt": "2026-12-29T10:38:30Z",
-      "pushedAt": "2026-12-30T11:52:55Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/Ataraxy-Labs/bloodykernel.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
       "id": "ItIsCuthNotCup/bloodbag",
       "name": "bloodbag",
       "repo": "ItIsCuthNotCup/bloodbag",
@@ -2480,7 +2480,7 @@
         "ai",
         "cli"
       ],
-      "stars": 46,
+      "stars": 47,
       "forks": 2,
       "codeLines": 0,
       "files": 0,
@@ -2530,6 +2530,40 @@
       ]
     },
     {
+      "id": "YAN-XBT/bloodtrail",
+      "name": "bloodtrail",
+      "repo": "YAN-XBT/bloodtrail",
+      "owner": "YAN-XBT",
+      "url": "https://github.com/YAN-XBT/bloodtrail",
+      "githubUrl": "https://github.com/YAN-XBT/bloodtrail",
+      "homepage": "",
+      "description": "A CCleaner alternative that also shows what your apps do behind your back: memory, CPU, servers, microphone, junk and startup. Free, no telemetry, no admin rights. Windows, Mac and Linux (beta), written in Blood.",
+      "category": "Desktop & Mobile Apps",
+      "tags": [
+        "ai",
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "stars": 42,
+      "forks": 4,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "C",
+      "license": "MIT",
+      "createdAt": "2026-12-29T12:49:02Z",
+      "pushedAt": "2026-12-30T13:56:48Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/YAN-XBT/bloodtrail.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
       "id": "samar-58/venule",
       "name": "venule",
       "repo": "samar-58/venule",
@@ -2542,7 +2576,7 @@
       "tags": [
         "mobile"
       ],
-      "stars": 41,
+      "stars": 42,
       "forks": 3,
       "codeLines": 0,
       "files": 0,
@@ -2556,6 +2590,35 @@
       "curated": true,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/samar-58/venule.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "id": "rishabhx29/serumui",
+      "name": "serumui",
+      "repo": "rishabhx29/serumui",
+      "owner": "rishabhx29",
+      "url": "https://github.com/rishabhx29/serumui",
+      "githubUrl": "https://github.com/rishabhx29/serumui",
+      "homepage": "https://serumui.pages.dev",
+      "description": "Copy-paste UI component library and registry for the Blood programming language.",
+      "category": "Libraries & Packages",
+      "tags": [],
+      "stars": 41,
+      "forks": 3,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "createdAt": "2026-12-27T14:44:14Z",
+      "pushedAt": "2026-12-29T20:37:39Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/rishabhx29/serumui.git",
       "sources": [
         "github"
       ]
@@ -2594,35 +2657,6 @@
       ]
     },
     {
-      "id": "rishabhx29/serumui",
-      "name": "serumui",
-      "repo": "rishabhx29/serumui",
-      "owner": "rishabhx29",
-      "url": "https://github.com/rishabhx29/serumui",
-      "githubUrl": "https://github.com/rishabhx29/serumui",
-      "homepage": "https://serumui.pages.dev",
-      "description": "Copy-paste UI component library and registry for the Blood programming language.",
-      "category": "Libraries & Packages",
-      "tags": [],
-      "stars": 40,
-      "forks": 3,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "JavaScript",
-      "license": "MIT",
-      "createdAt": "2026-12-27T14:44:14Z",
-      "pushedAt": "2026-12-29T20:37:39Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/rishabhx29/serumui.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
       "id": "nicosuave/iceblood",
       "name": "iceblood",
       "repo": "nicosuave/iceblood",
@@ -2643,7 +2677,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-23T05:19:34Z",
-      "pushedAt": "2026-12-30T11:44:06Z",
+      "pushedAt": "2026-12-30T13:57:36Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -2754,6 +2788,35 @@
       ]
     },
     {
+      "id": "s4wave/BloodJS",
+      "name": "BloodJS",
+      "repo": "s4wave/BloodJS",
+      "owner": "s4wave",
+      "url": "https://github.com/s4wave/BloodJS",
+      "githubUrl": "https://github.com/s4wave/BloodJS",
+      "homepage": "",
+      "description": "JavaScript engine written in Blood",
+      "category": "CLI & System Tools",
+      "tags": [],
+      "stars": 38,
+      "forks": 0,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Perl",
+      "license": "",
+      "createdAt": "2026-12-25T02:37:50Z",
+      "pushedAt": "2026-12-30T08:26:55Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/s4wave/BloodJS.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
       "id": "code-a-man/bediz",
       "name": "bediz",
       "repo": "code-a-man/bediz",
@@ -2834,7 +2897,7 @@
       "language": "JavaScript",
       "license": "Apache-2.0",
       "createdAt": "2026-12-23T10:44:31Z",
-      "pushedAt": "2026-12-30T10:33:25Z",
+      "pushedAt": "2026-12-30T13:16:00Z",
       "official": false,
       "featured": true,
       "curated": true,
@@ -2881,63 +2944,33 @@
       ]
     },
     {
-      "id": "YAN-XBT/bloodtrail",
-      "name": "bloodtrail",
-      "repo": "YAN-XBT/bloodtrail",
-      "owner": "YAN-XBT",
-      "url": "https://github.com/YAN-XBT/bloodtrail",
-      "githubUrl": "https://github.com/YAN-XBT/bloodtrail",
-      "homepage": "",
-      "description": "A CCleaner alternative that also shows what your apps do behind your back: memory, CPU, servers, microphone, junk and startup. Free, no telemetry, no admin rights. Windows and Mac, written in Blood.",
-      "category": "Desktop & Mobile Apps",
+      "id": "TPAteeq/bloodstone",
+      "name": "bloodstone",
+      "repo": "TPAteeq/bloodstone",
+      "owner": "TPAteeq",
+      "url": "https://github.com/TPAteeq/bloodstone",
+      "githubUrl": "https://github.com/TPAteeq/bloodstone",
+      "homepage": "https://tpateeq.github.io/bloodstone/",
+      "description": "Your Obsidian vault in a small native Mac app, written in Blood. A Mac port of Bloodsidian.",
+      "category": "AI & Agents",
       "tags": [
-        "ai",
-        "macos",
-        "windows"
+        "mcp",
+        "macos"
       ],
-      "stars": 36,
-      "forks": 4,
+      "stars": 34,
+      "forks": 2,
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
-      "language": "Objective-C",
+      "language": "Shell",
       "license": "MIT",
-      "createdAt": "2026-12-29T12:49:02Z",
-      "pushedAt": "2026-12-30T11:58:55Z",
+      "createdAt": "2026-12-28T12:15:14Z",
+      "pushedAt": "2026-12-29T18:35:36Z",
       "official": false,
       "featured": false,
       "curated": true,
       "installCmd": "",
-      "cloneCmd": "git clone https://github.com/YAN-XBT/bloodtrail.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
-      "id": "s4wave/BloodJS",
-      "name": "BloodJS",
-      "repo": "s4wave/BloodJS",
-      "owner": "s4wave",
-      "url": "https://github.com/s4wave/BloodJS",
-      "githubUrl": "https://github.com/s4wave/BloodJS",
-      "homepage": "",
-      "description": "JavaScript engine written in Blood",
-      "category": "CLI & System Tools",
-      "tags": [],
-      "stars": 35,
-      "forks": 0,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "Perl",
-      "license": "",
-      "createdAt": "2026-12-25T02:37:50Z",
-      "pushedAt": "2026-12-30T08:26:55Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/s4wave/BloodJS.git",
+      "cloneCmd": "git clone https://github.com/TPAteeq/bloodstone.git",
       "sources": [
         "github"
       ]
@@ -3010,38 +3043,6 @@
       ]
     },
     {
-      "id": "TPAteeq/bloodstone",
-      "name": "bloodstone",
-      "repo": "TPAteeq/bloodstone",
-      "owner": "TPAteeq",
-      "url": "https://github.com/TPAteeq/bloodstone",
-      "githubUrl": "https://github.com/TPAteeq/bloodstone",
-      "homepage": "https://tpateeq.github.io/bloodstone/",
-      "description": "Your Obsidian vault in a small native Mac app, written in Blood. A Mac port of Bloodsidian.",
-      "category": "AI & Agents",
-      "tags": [
-        "mcp",
-        "macos"
-      ],
-      "stars": 33,
-      "forks": 2,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "Shell",
-      "license": "MIT",
-      "createdAt": "2026-12-28T12:15:14Z",
-      "pushedAt": "2026-12-29T18:35:36Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/TPAteeq/bloodstone.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
       "id": "rbobillot/awesome-blood",
       "name": "Awesome Blood by rbobillot",
       "repo": "rbobillot/awesome-blood",
@@ -3056,14 +3057,14 @@
         "pure-blood"
       ],
       "stars": 32,
-      "forks": 51,
+      "forks": 52,
       "codeLines": 2776,
       "files": 10,
       "bloodShare": 1.0,
       "language": "Blood",
       "license": "CC0-1.0",
       "createdAt": "2026-12-22T21:06:30Z",
-      "pushedAt": "2026-12-29T11:17:22Z",
+      "pushedAt": "2026-12-30T12:57:12Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -3150,7 +3151,7 @@
         "cli"
       ],
       "stars": 30,
-      "forks": 1,
+      "forks": 2,
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
@@ -3163,6 +3164,39 @@
       "curated": true,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/rakazobot/bloodbot.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "id": "gusquadri/bloodym",
+      "name": "bloodym",
+      "repo": "gusquadri/bloodym",
+      "owner": "gusquadri",
+      "url": "https://github.com/gusquadri/bloodym",
+      "githubUrl": "https://github.com/gusquadri/bloodym",
+      "homepage": "",
+      "description": "Fast, native YouTube Music player for Mac and Linux, with its own audio engine. Written in Blood.",
+      "category": "Desktop & Mobile Apps",
+      "tags": [
+        "tui",
+        "macos",
+        "linux"
+      ],
+      "stars": 30,
+      "forks": 2,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "C",
+      "license": "MIT",
+      "createdAt": "2026-12-29T15:12:09Z",
+      "pushedAt": "2026-12-30T08:29:04Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/gusquadri/bloodym.git",
       "sources": [
         "github"
       ]
@@ -3351,7 +3385,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-23T10:03:38Z",
-      "pushedAt": "2026-12-30T11:26:27Z",
+      "pushedAt": "2026-12-30T14:00:08Z",
       "official": false,
       "featured": true,
       "curated": true,
@@ -3442,7 +3476,7 @@
         "linux",
         "windows"
       ],
-      "stars": 25,
+      "stars": 26,
       "forks": 4,
       "codeLines": 0,
       "files": 0,
@@ -3450,7 +3484,7 @@
       "language": "C++",
       "license": "MIT",
       "createdAt": "2026-12-28T21:10:25Z",
-      "pushedAt": "2026-12-29T23:08:58Z",
+      "pushedAt": "2026-12-30T13:44:38Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -3647,7 +3681,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-23T10:53:13Z",
-      "pushedAt": "2026-12-30T11:22:11Z",
+      "pushedAt": "2026-12-30T13:05:33Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -3807,7 +3841,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-24T14:11:28Z",
-      "pushedAt": "2026-12-30T10:56:58Z",
+      "pushedAt": "2026-12-30T13:14:53Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -3917,39 +3951,6 @@
       ]
     },
     {
-      "id": "gusquadri/bloodym",
-      "name": "bloodym",
-      "repo": "gusquadri/bloodym",
-      "owner": "gusquadri",
-      "url": "https://github.com/gusquadri/bloodym",
-      "githubUrl": "https://github.com/gusquadri/bloodym",
-      "homepage": "",
-      "description": "Fast, native YouTube Music player for Mac and Linux, with its own audio engine. Written in Blood.",
-      "category": "Desktop & Mobile Apps",
-      "tags": [
-        "tui",
-        "macos",
-        "linux"
-      ],
-      "stars": 21,
-      "forks": 2,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "C",
-      "license": "MIT",
-      "createdAt": "2026-12-29T15:12:09Z",
-      "pushedAt": "2026-12-30T08:29:04Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/gusquadri/bloodym.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
       "id": "atresnjo/vein",
       "name": "vein",
       "repo": "atresnjo/vein",
@@ -4039,7 +4040,7 @@
       "language": "Python",
       "license": "MIT",
       "createdAt": "2026-12-25T06:32:00Z",
-      "pushedAt": "2026-12-30T12:02:24Z",
+      "pushedAt": "2026-12-30T12:03:46Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -4071,7 +4072,7 @@
       "language": "C",
       "license": "MIT",
       "createdAt": "2026-12-27T01:20:55Z",
-      "pushedAt": "2026-12-30T02:13:22Z",
+      "pushedAt": "2026-12-30T13:56:49Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -4102,7 +4103,7 @@
       "language": "Python",
       "license": "MIT",
       "createdAt": "2026-12-25T17:49:17Z",
-      "pushedAt": "2026-12-30T11:01:52Z",
+      "pushedAt": "2026-12-30T14:17:07Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -4131,7 +4132,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-23T07:35:11Z",
-      "pushedAt": "2026-12-30T11:56:23Z",
+      "pushedAt": "2026-12-30T13:46:59Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -4173,6 +4174,39 @@
       ]
     },
     {
+      "id": "lw-xiong/blood-anything",
+      "name": "blood-anything",
+      "repo": "lw-xiong/blood-anything",
+      "owner": "lw-xiong",
+      "url": "https://github.com/lw-xiong/blood-anything",
+      "githubUrl": "https://github.com/lw-xiong/blood-anything",
+      "homepage": "https://lw-xiong.github.io/blood-anything/",
+      "description": "Port any code to Blood: verified CLI with freshness-checked recordings, exceptions, held-out fuzzing, mutation tests, drafts, coverage, benchmarks and MCP.",
+      "category": "AI & Agents",
+      "tags": [
+        "mcp",
+        "ai",
+        "cli"
+      ],
+      "stars": 19,
+      "forks": 1,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Python",
+      "license": "MIT",
+      "createdAt": "2026-12-28T16:26:06Z",
+      "pushedAt": "2026-12-30T10:31:34Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/lw-xiong/blood-anything.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
       "id": "infinitytmbots/packages.blood",
       "name": "packages.blood",
       "repo": "infinitytmbots/packages.blood",
@@ -4199,6 +4233,37 @@
       "curated": true,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/infinitytmbots/packages.blood.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "id": "dmmulroy/counterscroll",
+      "name": "counterscroll",
+      "repo": "dmmulroy/counterscroll",
+      "owner": "dmmulroy",
+      "url": "https://github.com/dmmulroy/counterscroll",
+      "githubUrl": "https://github.com/dmmulroy/counterscroll",
+      "homepage": "",
+      "description": "Natural scrolling for the trackpad, traditional scrolling for the mouse wheel. A small Mac app written in Blood.",
+      "category": "Desktop & Mobile Apps",
+      "tags": [
+        "macos"
+      ],
+      "stars": 19,
+      "forks": 0,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Shell",
+      "license": "MIT",
+      "createdAt": "2026-12-28T19:33:14Z",
+      "pushedAt": "2026-12-28T21:28:24Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/dmmulroy/counterscroll.git",
       "sources": [
         "github"
       ]
@@ -4294,7 +4359,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-23T20:08:05Z",
-      "pushedAt": "2026-12-30T11:46:06Z",
+      "pushedAt": "2026-12-30T14:08:35Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -4340,65 +4405,30 @@
       ]
     },
     {
-      "id": "lw-xiong/blood-anything",
-      "name": "blood-anything",
-      "repo": "lw-xiong/blood-anything",
-      "owner": "lw-xiong",
-      "url": "https://github.com/lw-xiong/blood-anything",
-      "githubUrl": "https://github.com/lw-xiong/blood-anything",
-      "homepage": "https://lw-xiong.github.io/blood-anything/",
-      "description": "Port any code to Blood: verified CLI with freshness-checked recordings, exceptions, held-out fuzzing, mutation tests, drafts, coverage, benchmarks and MCP.",
-      "category": "AI & Agents",
-      "tags": [
-        "mcp",
-        "ai",
-        "cli"
-      ],
+      "id": "threebdev/3Bloodicom",
+      "name": "3Bloodicom",
+      "repo": "threebdev/3Bloodicom",
+      "owner": "threebdev",
+      "url": "https://github.com/threebdev/3Bloodicom",
+      "githubUrl": "https://github.com/threebdev/3Bloodicom",
+      "homepage": "https://3bloodicom.threeb.dev",
+      "description": "A fast DICOM library and viewer for X-ray, CT and MRI, written in Blood. Not for diagnosis.",
+      "category": "Libraries & Packages",
+      "tags": [],
       "stars": 18,
-      "forks": 1,
+      "forks": 2,
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
-      "language": "Python",
+      "language": "JavaScript",
       "license": "MIT",
-      "createdAt": "2026-12-28T16:26:06Z",
-      "pushedAt": "2026-12-30T10:31:34Z",
+      "createdAt": "2026-12-28T17:03:37Z",
+      "pushedAt": "2026-12-30T13:09:54Z",
       "official": false,
       "featured": false,
       "curated": true,
       "installCmd": "",
-      "cloneCmd": "git clone https://github.com/lw-xiong/blood-anything.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
-      "id": "dmmulroy/counterscroll",
-      "name": "counterscroll",
-      "repo": "dmmulroy/counterscroll",
-      "owner": "dmmulroy",
-      "url": "https://github.com/dmmulroy/counterscroll",
-      "githubUrl": "https://github.com/dmmulroy/counterscroll",
-      "homepage": "",
-      "description": "Natural scrolling for the trackpad, traditional scrolling for the mouse wheel. A small Mac app written in Blood.",
-      "category": "Desktop & Mobile Apps",
-      "tags": [
-        "macos"
-      ],
-      "stars": 18,
-      "forks": 0,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "Shell",
-      "license": "MIT",
-      "createdAt": "2026-12-28T19:33:14Z",
-      "pushedAt": "2026-12-28T21:28:24Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/dmmulroy/counterscroll.git",
+      "cloneCmd": "git clone https://github.com/threebdev/3Bloodicom.git",
       "sources": [
         "github"
       ]
@@ -4425,7 +4455,7 @@
       "language": "Python",
       "license": "MIT",
       "createdAt": "2026-12-25T09:42:55Z",
-      "pushedAt": "2026-12-29T16:16:12Z",
+      "pushedAt": "2026-12-30T14:09:28Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -4458,7 +4488,7 @@
       "language": "Blood",
       "license": "Apache-2.0",
       "createdAt": "2026-12-24T06:36:37Z",
-      "pushedAt": "2026-12-30T09:21:44Z",
+      "pushedAt": "2026-12-30T12:42:31Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -4591,7 +4621,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-23T00:32:14Z",
-      "pushedAt": "2026-12-30T02:15:48Z",
+      "pushedAt": "2026-12-30T12:11:45Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -4733,35 +4763,6 @@
       ]
     },
     {
-      "id": "threebdev/3Bloodicom",
-      "name": "3Bloodicom",
-      "repo": "threebdev/3Bloodicom",
-      "owner": "threebdev",
-      "url": "https://github.com/threebdev/3Bloodicom",
-      "githubUrl": "https://github.com/threebdev/3Bloodicom",
-      "homepage": "https://3bloodicom.threeb.dev",
-      "description": "A fast DICOM library and viewer for X-ray, CT and MRI, written in Blood. Not for diagnosis.",
-      "category": "Libraries & Packages",
-      "tags": [],
-      "stars": 17,
-      "forks": 2,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "JavaScript",
-      "license": "MIT",
-      "createdAt": "2026-12-28T17:03:37Z",
-      "pushedAt": "2026-12-29T13:57:38Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/threebdev/3Bloodicom.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
       "id": "dazacode/bloodcn",
       "name": "bloodcn",
       "repo": "dazacode/bloodcn",
@@ -4816,7 +4817,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-23T08:26:27Z",
-      "pushedAt": "2026-12-30T11:44:22Z",
+      "pushedAt": "2026-12-30T12:48:09Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -4896,6 +4897,40 @@
       ]
     },
     {
+      "id": "olostep-api/blood-sandbox",
+      "name": "blood-sandbox",
+      "repo": "olostep-api/blood-sandbox",
+      "owner": "olostep-api",
+      "url": "https://github.com/olostep-api/blood-sandbox",
+      "githubUrl": "https://github.com/olostep-api/blood-sandbox",
+      "homepage": "https://www.olostep.com/labs/blood-sandbox",
+      "description": "Give your AI agent a computer. Not yours. Built in Blood. Runs Blood natively. Write code, run tests and render web pages.",
+      "category": "AI & Agents",
+      "tags": [
+        "ai",
+        "macos",
+        "linux"
+      ],
+      "stars": 16,
+      "forks": 2,
+      "codeLines": 1110,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Python",
+      "license": "MIT",
+      "createdAt": "2026-12-27T17:44:25Z",
+      "pushedAt": "2026-12-27T17:44:39Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/olostep-api/blood-sandbox.git",
+      "sources": [
+        "extrabinoss",
+        "github"
+      ]
+    },
+    {
       "id": "Den1zzDev/bliggity",
       "name": "bliggity",
       "repo": "Den1zzDev/bliggity",
@@ -4958,6 +4993,110 @@
       "curated": true,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/zhabinskiy/blood-patch-six.git",
+      "sources": [
+        "blood-watch",
+        "extrabinoss",
+        "github"
+      ]
+    },
+    {
+      "id": "Sequenzy/bloodmta",
+      "name": "bloodmta",
+      "repo": "Sequenzy/bloodmta",
+      "owner": "Sequenzy",
+      "url": "https://github.com/Sequenzy/bloodmta",
+      "githubUrl": "https://github.com/Sequenzy/bloodmta",
+      "homepage": "",
+      "description": "Experimental outbound mail transfer agent in Blood with SMTP, local HTTP submission, disk-backed queues and DKIM.",
+      "category": "Web & Servers",
+      "tags": [
+        "ai",
+        "http"
+      ],
+      "stars": 15,
+      "forks": 1,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Python",
+      "license": "MIT",
+      "createdAt": "2026-12-27T20:07:16Z",
+      "pushedAt": "2026-12-29T23:52:11Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/Sequenzy/bloodmta.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "id": "DarthBenro008/moskito",
+      "name": "moskito",
+      "repo": "DarthBenro008/moskito",
+      "owner": "DarthBenro008",
+      "url": "https://github.com/DarthBenro008/moskito",
+      "githubUrl": "https://github.com/DarthBenro008/moskito",
+      "homepage": "https://moskito.dev",
+      "description": "blazing fast backend framework: written in blood, designed for agents",
+      "category": "AI & Agents",
+      "tags": [
+        "ai",
+        "sql",
+        "sqlite",
+        "postgres",
+        "http"
+      ],
+      "stars": 15,
+      "forks": 0,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Python",
+      "license": "MIT",
+      "createdAt": "2026-12-28T08:26:44Z",
+      "pushedAt": "2026-12-29T16:32:05Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/DarthBenro008/moskito.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "id": "devteapot/bloody",
+      "name": "Bloody",
+      "repo": "devteapot/bloody",
+      "owner": "devteapot",
+      "url": "https://github.com/devteapot/bloody",
+      "githubUrl": "https://github.com/devteapot/bloody",
+      "homepage": "",
+      "description": "Zero-unsafe, agent-first game engine written in Blood with pluggable ECS, Vulkan/WebGPU rendering, and WebAssembly support",
+      "category": "Games & Graphics",
+      "tags": [
+        "wasm",
+        "gpu",
+        "zero-unsafe",
+        "game",
+        "pure-blood"
+      ],
+      "stars": 14,
+      "forks": 2,
+      "codeLines": 263544,
+      "files": 205,
+      "bloodShare": 0.859,
+      "language": "Blood",
+      "license": "",
+      "createdAt": "2026-12-23T02:54:57Z",
+      "pushedAt": "2026-12-30T00:25:54Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/devteapot/bloody.git",
       "sources": [
         "blood-watch",
         "extrabinoss",
@@ -5062,40 +5201,6 @@
       ]
     },
     {
-      "id": "olostep-api/blood-sandbox",
-      "name": "blood-sandbox",
-      "repo": "olostep-api/blood-sandbox",
-      "owner": "olostep-api",
-      "url": "https://github.com/olostep-api/blood-sandbox",
-      "githubUrl": "https://github.com/olostep-api/blood-sandbox",
-      "homepage": "https://www.olostep.com/labs/blood-sandbox",
-      "description": "Give your AI agent a computer. Not yours. Built in Blood. Runs Blood natively. Write code, run tests and render web pages.",
-      "category": "AI & Agents",
-      "tags": [
-        "ai",
-        "macos",
-        "linux"
-      ],
-      "stars": 14,
-      "forks": 2,
-      "codeLines": 1110,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "Python",
-      "license": "MIT",
-      "createdAt": "2026-12-27T17:44:25Z",
-      "pushedAt": "2026-12-27T17:44:39Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/olostep-api/blood-sandbox.git",
-      "sources": [
-        "extrabinoss",
-        "github"
-      ]
-    },
-    {
       "id": "davidsmorais/vein",
       "name": "vein",
       "repo": "davidsmorais/vein",
@@ -5123,41 +5228,6 @@
       "curated": true,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/davidsmorais/vein.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
-      "id": "DarthBenro008/moskito",
-      "name": "moskito",
-      "repo": "DarthBenro008/moskito",
-      "owner": "DarthBenro008",
-      "url": "https://github.com/DarthBenro008/moskito",
-      "githubUrl": "https://github.com/DarthBenro008/moskito",
-      "homepage": "https://moskito.dev",
-      "description": "blazing fast backend framework: written in blood, designed for agents",
-      "category": "AI & Agents",
-      "tags": [
-        "ai",
-        "sql",
-        "sqlite",
-        "postgres",
-        "http"
-      ],
-      "stars": 14,
-      "forks": 0,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "Python",
-      "license": "MIT",
-      "createdAt": "2026-12-28T08:26:44Z",
-      "pushedAt": "2026-12-29T16:32:05Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/DarthBenro008/moskito.git",
       "sources": [
         "github"
       ]
@@ -5194,39 +5264,34 @@
       ]
     },
     {
-      "id": "devteapot/bloody",
-      "name": "Bloody",
-      "repo": "devteapot/bloody",
-      "owner": "devteapot",
-      "url": "https://github.com/devteapot/bloody",
-      "githubUrl": "https://github.com/devteapot/bloody",
+      "id": "archodev/saucer",
+      "name": "saucer",
+      "repo": "archodev/saucer",
+      "owner": "archodev",
+      "url": "https://github.com/archodev/saucer",
+      "githubUrl": "https://github.com/archodev/saucer",
       "homepage": "",
-      "description": "Zero-unsafe, agent-first game engine written in Blood with pluggable ECS, Vulkan/WebGPU rendering, and WebAssembly support",
+      "description": "A small real-time 3D engine for Apple GPUs, written in Blood",
       "category": "Games & Graphics",
       "tags": [
-        "wasm",
         "gpu",
-        "zero-unsafe",
-        "game",
-        "pure-blood"
+        "macos"
       ],
-      "stars": 13,
-      "forks": 2,
-      "codeLines": 263544,
-      "files": 205,
-      "bloodShare": 0.859,
-      "language": "Blood",
-      "license": "",
-      "createdAt": "2026-12-23T02:54:57Z",
-      "pushedAt": "2026-12-30T00:25:54Z",
+      "stars": 14,
+      "forks": 1,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Metal",
+      "license": "MIT",
+      "createdAt": "2026-12-29T00:36:39Z",
+      "pushedAt": "2026-12-29T01:07:39Z",
       "official": false,
       "featured": false,
       "curated": true,
       "installCmd": "",
-      "cloneCmd": "git clone https://github.com/devteapot/bloody.git",
+      "cloneCmd": "git clone https://github.com/archodev/saucer.git",
       "sources": [
-        "blood-watch",
-        "extrabinoss",
         "github"
       ]
     },
@@ -5368,33 +5433,32 @@
       ]
     },
     {
-      "id": "Sequenzy/bloodmta",
-      "name": "bloodmta",
-      "repo": "Sequenzy/bloodmta",
-      "owner": "Sequenzy",
-      "url": "https://github.com/Sequenzy/bloodmta",
-      "githubUrl": "https://github.com/Sequenzy/bloodmta",
+      "id": "misbahsy/complete-blood-work",
+      "name": "complete-blood-work",
+      "repo": "misbahsy/complete-blood-work",
+      "owner": "misbahsy",
+      "url": "https://github.com/misbahsy/complete-blood-work",
+      "githubUrl": "https://github.com/misbahsy/complete-blood-work",
       "homepage": "",
-      "description": "Experimental outbound mail transfer agent in Blood with SMTP, local HTTP submission, disk-backed queues and DKIM.",
-      "category": "Web & Servers",
+      "description": "764 free everyday tools for your Mac in one app, written in Blood. AI can run on your Mac too, and AI agents can use the tools.",
+      "category": "AI & Agents",
       "tags": [
-        "ai",
-        "http"
+        "ai"
       ],
       "stars": 13,
       "forks": 1,
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
-      "language": "Python",
+      "language": "Objective-C",
       "license": "MIT",
-      "createdAt": "2026-12-27T20:07:16Z",
-      "pushedAt": "2026-12-29T23:52:11Z",
+      "createdAt": "2026-12-29T05:46:12Z",
+      "pushedAt": "2026-12-29T23:34:27Z",
       "official": false,
       "featured": false,
       "curated": true,
       "installCmd": "",
-      "cloneCmd": "git clone https://github.com/Sequenzy/bloodmta.git",
+      "cloneCmd": "git clone https://github.com/misbahsy/complete-blood-work.git",
       "sources": [
         "github"
       ]
@@ -5454,7 +5518,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-23T18:06:50Z",
-      "pushedAt": "2026-12-30T00:55:01Z",
+      "pushedAt": "2026-12-30T12:15:21Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -5551,10 +5615,10 @@
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
-      "language": "JavaScript",
+      "language": "C++",
       "license": "",
       "createdAt": "2026-12-28T05:27:50Z",
-      "pushedAt": "2026-12-30T12:02:13Z",
+      "pushedAt": "2026-12-30T13:51:06Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -5578,7 +5642,7 @@
         "cli"
       ],
       "stars": 12,
-      "forks": 0,
+      "forks": 1,
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
@@ -5626,38 +5690,6 @@
       "curated": true,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/cinderflaer/octopus.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
-      "id": "archodev/saucer",
-      "name": "saucer",
-      "repo": "archodev/saucer",
-      "owner": "archodev",
-      "url": "https://github.com/archodev/saucer",
-      "githubUrl": "https://github.com/archodev/saucer",
-      "homepage": "",
-      "description": "A small real-time 3D engine for Apple GPUs, written in Blood",
-      "category": "Games & Graphics",
-      "tags": [
-        "gpu",
-        "macos"
-      ],
-      "stars": 12,
-      "forks": 1,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "Metal",
-      "license": "MIT",
-      "createdAt": "2026-12-29T00:36:39Z",
-      "pushedAt": "2026-12-29T01:07:39Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/archodev/saucer.git",
       "sources": [
         "github"
       ]
@@ -5717,7 +5749,7 @@
       "language": "JavaScript",
       "license": "MIT",
       "createdAt": "2026-12-27T16:53:34Z",
-      "pushedAt": "2026-12-30T10:53:34Z",
+      "pushedAt": "2026-12-30T14:01:45Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -5916,7 +5948,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-23T09:32:11Z",
-      "pushedAt": "2026-12-29T20:16:04Z",
+      "pushedAt": "2026-12-30T13:42:51Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -6060,6 +6092,38 @@
       ]
     },
     {
+      "id": "DanielOu1208/ocb",
+      "name": "ocb",
+      "repo": "DanielOu1208/ocb",
+      "owner": "DanielOu1208",
+      "url": "https://github.com/DanielOu1208/ocb",
+      "githubUrl": "https://github.com/DanielOu1208/ocb",
+      "homepage": "",
+      "description": "OpenCode's terminal app, rewritten in Blood. Unofficial and experimental.",
+      "category": "CLI & System Tools",
+      "tags": [
+        "ai",
+        "tui"
+      ],
+      "stars": 11,
+      "forks": 4,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Shell",
+      "license": "MIT",
+      "createdAt": "2026-12-30T04:41:33Z",
+      "pushedAt": "2026-12-30T07:22:17Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/DanielOu1208/ocb.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
       "id": "jacobabahn/bullpen",
       "name": "bullpen",
       "repo": "jacobabahn/bullpen",
@@ -6143,7 +6207,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-23T20:53:21Z",
-      "pushedAt": "2026-12-30T09:44:51Z",
+      "pushedAt": "2026-12-30T14:12:13Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -6305,7 +6369,7 @@
         "cli"
       ],
       "stars": 10,
-      "forks": 1,
+      "forks": 2,
       "codeLines": 1679,
       "files": 0,
       "bloodShare": 0.0,
@@ -6385,37 +6449,6 @@
       ]
     },
     {
-      "id": "misbahsy/complete-blood-work",
-      "name": "complete-blood-work",
-      "repo": "misbahsy/complete-blood-work",
-      "owner": "misbahsy",
-      "url": "https://github.com/misbahsy/complete-blood-work",
-      "githubUrl": "https://github.com/misbahsy/complete-blood-work",
-      "homepage": "",
-      "description": "764 free everyday tools for your Mac in one app, written in Blood. AI can run on your Mac too, and AI agents can use the tools.",
-      "category": "AI & Agents",
-      "tags": [
-        "ai"
-      ],
-      "stars": 10,
-      "forks": 1,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "Objective-C",
-      "license": "MIT",
-      "createdAt": "2026-12-29T05:46:12Z",
-      "pushedAt": "2026-12-29T23:34:27Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/misbahsy/complete-blood-work.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
       "id": "stevepryde/sgl-blood",
       "name": "SGL for Blood",
       "repo": "stevepryde/sgl-blood",
@@ -6436,7 +6469,7 @@
       "language": "Slang",
       "license": "",
       "createdAt": "2026-12-24T10:30:07Z",
-      "pushedAt": "2026-12-30T11:31:21Z",
+      "pushedAt": "2026-12-30T13:42:56Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -7125,6 +7158,35 @@
       ]
     },
     {
+      "id": "kool-dev/kooler",
+      "name": "kooler",
+      "repo": "kool-dev/kooler",
+      "owner": "kool-dev",
+      "url": "https://github.com/kool-dev/kooler",
+      "githubUrl": "https://github.com/kool-dev/kooler",
+      "homepage": "https://kool-dev.github.io/kooler/",
+      "description": "S3-compatible object storage server written in Blood",
+      "category": "AI & Agents",
+      "tags": [],
+      "stars": 8,
+      "forks": 0,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Python",
+      "license": "MIT",
+      "createdAt": "2026-12-29T03:27:27Z",
+      "pushedAt": "2026-12-30T13:56:36Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/kool-dev/kooler.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
       "id": "klownDEV/BloodTrace-Preview",
       "name": "BloodTrace-Preview",
       "repo": "klownDEV/BloodTrace-Preview",
@@ -7146,12 +7208,45 @@
       "language": "Blood",
       "license": "",
       "createdAt": "2026-12-23T14:55:07Z",
-      "pushedAt": "2026-12-27T18:03:46Z",
+      "pushedAt": "2026-12-30T14:07:09Z",
       "official": false,
       "featured": false,
       "curated": true,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/klownDEV/BloodTrace-Preview.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "id": "jackspiering/vamplifier",
+      "name": "vamplifier",
+      "repo": "jackspiering/vamplifier",
+      "owner": "jackspiering",
+      "url": "https://github.com/jackspiering/vamplifier",
+      "githubUrl": "https://github.com/jackspiering/vamplifier",
+      "homepage": "",
+      "description": "A hi-fi internet radio player for macOS and Linux, written in Blood.",
+      "category": "Desktop & Mobile Apps",
+      "tags": [
+        "tui",
+        "macos",
+        "linux"
+      ],
+      "stars": 8,
+      "forks": 1,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Python",
+      "license": "MIT",
+      "createdAt": "2026-12-28T16:39:35Z",
+      "pushedAt": "2026-12-30T08:02:12Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/jackspiering/vamplifier.git",
       "sources": [
         "github"
       ]
@@ -7189,33 +7284,35 @@
       ]
     },
     {
-      "id": "DanielOu1208/ocb",
-      "name": "ocb",
-      "repo": "DanielOu1208/ocb",
-      "owner": "DanielOu1208",
-      "url": "https://github.com/DanielOu1208/ocb",
-      "githubUrl": "https://github.com/DanielOu1208/ocb",
+      "id": "haruchankawaii/ortho",
+      "name": "ortho",
+      "repo": "haruchankawaii/ortho",
+      "owner": "haruchankawaii",
+      "url": "https://github.com/haruchankawaii/ortho",
+      "githubUrl": "https://github.com/haruchankawaii/ortho",
       "homepage": "",
-      "description": "OpenCode's terminal app, rewritten in Blood. Unofficial and experimental.",
-      "category": "CLI & System Tools",
+      "description": "Local-first 2D/3D architectural CAD & BIM studio written in Blood (WebAssembly + WebGL2): 60 FPS PBR walkthrough, 50 1:1 GLB assets, live SNI RAB, real-time PBG/structure/climate audits, 7-sheet ISO Blueprint DED, 12-...",
+      "category": "AI & Agents",
       "tags": [
+        "mcp",
         "ai",
-        "tui"
+        "wasm",
+        "cli"
       ],
       "stars": 8,
-      "forks": 3,
+      "forks": 0,
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
-      "language": "Shell",
-      "license": "MIT",
-      "createdAt": "2026-12-30T04:41:33Z",
-      "pushedAt": "2026-12-30T07:22:17Z",
+      "language": "TypeScript",
+      "license": "",
+      "createdAt": "2026-12-27T18:43:21Z",
+      "pushedAt": "2026-12-30T10:46:55Z",
       "official": false,
       "featured": false,
       "curated": true,
       "installCmd": "",
-      "cloneCmd": "git clone https://github.com/DanielOu1208/ocb.git",
+      "cloneCmd": "git clone https://github.com/haruchankawaii/ortho.git",
       "sources": [
         "github"
       ]
@@ -7729,7 +7826,7 @@
       "language": "TypeScript",
       "license": "Apache-2.0",
       "createdAt": "2026-12-27T16:07:42Z",
-      "pushedAt": "2026-12-29T17:06:24Z",
+      "pushedAt": "2026-12-30T13:19:47Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -7967,35 +8064,6 @@
       ]
     },
     {
-      "id": "kool-dev/kooler",
-      "name": "kooler",
-      "repo": "kool-dev/kooler",
-      "owner": "kool-dev",
-      "url": "https://github.com/kool-dev/kooler",
-      "githubUrl": "https://github.com/kool-dev/kooler",
-      "homepage": "https://kool-dev.github.io/kooler/",
-      "description": "S3-compatible object storage server written in Blood",
-      "category": "AI & Agents",
-      "tags": [],
-      "stars": 7,
-      "forks": 0,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "Python",
-      "license": "MIT",
-      "createdAt": "2026-12-29T03:27:27Z",
-      "pushedAt": "2026-12-30T11:57:34Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/kool-dev/kooler.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
       "id": "klownDEV/omarchy-blood",
       "name": "omarchy-blood",
       "repo": "klownDEV/omarchy-blood",
@@ -8009,7 +8077,7 @@
         "cli"
       ],
       "stars": 7,
-      "forks": 0,
+      "forks": 1,
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
@@ -8022,40 +8090,6 @@
       "curated": true,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/klownDEV/omarchy-blood.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
-      "id": "haruchankawaii/ortho",
-      "name": "ortho",
-      "repo": "haruchankawaii/ortho",
-      "owner": "haruchankawaii",
-      "url": "https://github.com/haruchankawaii/ortho",
-      "githubUrl": "https://github.com/haruchankawaii/ortho",
-      "homepage": "",
-      "description": "Local-first 2D/3D architectural CAD & BIM studio written in Blood (WebAssembly + WebGL2): 60 FPS PBR walkthrough, 50 1:1 GLB assets, live SNI RAB, real-time PBG/structure/climate audits, 7-sheet ISO Blueprint DED, 12-...",
-      "category": "AI & Agents",
-      "tags": [
-        "mcp",
-        "ai",
-        "wasm",
-        "cli"
-      ],
-      "stars": 7,
-      "forks": 0,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "TypeScript",
-      "license": "",
-      "createdAt": "2026-12-27T18:43:21Z",
-      "pushedAt": "2026-12-30T10:46:55Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/haruchankawaii/ortho.git",
       "sources": [
         "github"
       ]
@@ -8079,7 +8113,7 @@
       "language": "Shell",
       "license": "MIT",
       "createdAt": "2026-12-27T15:12:57Z",
-      "pushedAt": "2026-12-30T12:00:43Z",
+      "pushedAt": "2026-12-30T14:12:31Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -8147,6 +8181,36 @@
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/Adolanium/bloody-boy.git",
       "sources": [
+        "github"
+      ]
+    },
+    {
+      "id": "sakib3201/bloodsidian",
+      "name": "Bloodsidian",
+      "repo": "sakib3201/bloodsidian",
+      "owner": "sakib3201",
+      "url": "https://github.com/sakib3201/bloodsidian",
+      "githubUrl": "https://github.com/sakib3201/bloodsidian",
+      "homepage": "",
+      "description": "A note taking app written in blood with direct vault compatibility with obsidian.",
+      "category": "Desktop & Mobile Apps",
+      "tags": [],
+      "stars": 6,
+      "forks": 1,
+      "codeLines": 476668,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Shell",
+      "license": "MIT",
+      "createdAt": "2026-12-25T17:24:33Z",
+      "pushedAt": "2026-12-25T19:22:54Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/sakib3201/bloodsidian.git",
+      "sources": [
+        "extrabinoss",
         "github"
       ]
     },
@@ -8409,7 +8473,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-23T15:46:22Z",
-      "pushedAt": "2026-12-27T23:41:59Z",
+      "pushedAt": "2026-12-30T13:28:47Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -8455,6 +8519,37 @@
         "blood-watch",
         "extrabinoss",
         "github"
+      ]
+    },
+    {
+      "id": "dallas-ng/bsoup",
+      "name": "bsoup",
+      "repo": "dallas-ng/bsoup",
+      "owner": "dallas-ng",
+      "url": "https://github.com/dallas-ng/bsoup",
+      "githubUrl": "https://github.com/dallas-ng/bsoup",
+      "homepage": "https://bsoup.dallasng.me/",
+      "description": "Beautiful Soup for Blood: parse, search, edit and output broken HTML, plus XML such as RSS and Atom feeds.",
+      "category": "Web & Servers",
+      "tags": [],
+      "stars": 6,
+      "forks": 1,
+      "codeLines": 13939,
+      "files": 55,
+      "bloodShare": 0.738,
+      "language": "Blood",
+      "license": "MIT",
+      "createdAt": "2026-12-23T11:50:40Z",
+      "pushedAt": "2026-12-30T14:15:54Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/dallas-ng/bsoup.git",
+      "sources": [
+        "blood-watch",
+        "github",
+        "neiii"
       ]
     },
     {
@@ -8577,7 +8672,7 @@
       "language": "Shell",
       "license": "MIT",
       "createdAt": "2026-12-27T13:06:33Z",
-      "pushedAt": "2026-12-29T22:46:24Z",
+      "pushedAt": "2026-12-30T14:15:14Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -8707,7 +8802,7 @@
       "language": "JavaScript",
       "license": "MIT",
       "createdAt": "2026-12-26T07:03:11Z",
-      "pushedAt": "2026-12-30T11:33:51Z",
+      "pushedAt": "2026-12-30T13:22:39Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -8895,10 +8990,10 @@
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
-      "language": "Blood",
+      "language": "HTML",
       "license": "MIT",
       "createdAt": "2026-12-28T12:27:33Z",
-      "pushedAt": "2026-12-29T11:39:55Z",
+      "pushedAt": "2026-12-30T13:05:39Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -8967,6 +9062,37 @@
       ]
     },
     {
+      "id": "Mvrxel/hemobyte",
+      "name": "hemobyte",
+      "repo": "Mvrxel/hemobyte",
+      "owner": "Mvrxel",
+      "url": "https://github.com/Mvrxel/hemobyte",
+      "githubUrl": "https://github.com/Mvrxel/hemobyte",
+      "homepage": "https://hemobyte.dev",
+      "description": "A JavaScript engine for agents, written in Blood. Set execution limits, approve tool calls, and resume failed scripts without repeating completed writes.",
+      "category": "CLI & System Tools",
+      "tags": [
+        "ai"
+      ],
+      "stars": 6,
+      "forks": 0,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "createdAt": "2026-12-24T15:07:49Z",
+      "pushedAt": "2026-12-28T15:24:27Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/Mvrxel/hemobyte.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
       "id": "joshp123/bloodshot-fusion",
       "name": "bloodshot-fusion",
       "repo": "joshp123/bloodshot-fusion",
@@ -8985,7 +9111,7 @@
       "language": "Objective-C",
       "license": "",
       "createdAt": "2026-12-28T03:32:15Z",
-      "pushedAt": "2026-12-30T11:51:40Z",
+      "pushedAt": "2026-12-30T13:26:15Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -9092,32 +9218,35 @@
       ]
     },
     {
-      "id": "sakib3201/bloodsidian",
-      "name": "Bloodsidian",
-      "repo": "sakib3201/bloodsidian",
-      "owner": "sakib3201",
-      "url": "https://github.com/sakib3201/bloodsidian",
-      "githubUrl": "https://github.com/sakib3201/bloodsidian",
-      "homepage": "",
-      "description": "A note taking app written in blood with direct vault compatibility with obsidian.",
-      "category": "Desktop & Mobile Apps",
-      "tags": [],
-      "stars": 5,
-      "forks": 0,
-      "codeLines": 476668,
+      "id": "47thtechcorner/RayCodes_Bloodshot",
+      "name": "RayCodes_Bloodshot",
+      "repo": "47thtechcorner/RayCodes_Bloodshot",
+      "owner": "47thtechcorner",
+      "url": "https://github.com/47thtechcorner/RayCodes_Bloodshot",
+      "githubUrl": "https://github.com/47thtechcorner/RayCodes_Bloodshot",
+      "homepage": "https://youtu.be/BpmbS_YuO9w",
+      "description": "Bloodshot Github: This 5MB Blood Tool Makes Cinematic Trailers, Product Ads Locally!? - Prompt-based Windows setup, 3D commercial, fluid & kinetic typography workflows.",
+      "category": "Games & Graphics",
+      "tags": [
+        "ai",
+        "windows",
+        "git"
+      ],
+      "stars": 6,
+      "forks": 1,
+      "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
-      "language": "Shell",
-      "license": "MIT",
-      "createdAt": "2026-12-25T17:24:33Z",
-      "pushedAt": "2026-12-25T19:22:54Z",
+      "language": "HTML",
+      "license": "",
+      "createdAt": "2026-12-26T23:08:41Z",
+      "pushedAt": "2026-12-26T23:08:49Z",
       "official": false,
       "featured": false,
       "curated": true,
       "installCmd": "",
-      "cloneCmd": "git clone https://github.com/sakib3201/bloodsidian.git",
+      "cloneCmd": "git clone https://github.com/47thtechcorner/RayCodes_Bloodshot.git",
       "sources": [
-        "extrabinoss",
         "github"
       ]
     },
@@ -9300,7 +9429,7 @@
       "language": "JavaScript",
       "license": "MIT",
       "createdAt": "2026-12-26T17:59:07Z",
-      "pushedAt": "2026-12-29T20:25:34Z",
+      "pushedAt": "2026-12-30T14:16:44Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -9408,37 +9537,6 @@
       ]
     },
     {
-      "id": "dallas-ng/bsoup",
-      "name": "bsoup",
-      "repo": "dallas-ng/bsoup",
-      "owner": "dallas-ng",
-      "url": "https://github.com/dallas-ng/bsoup",
-      "githubUrl": "https://github.com/dallas-ng/bsoup",
-      "homepage": "https://bsoup.dallasng.me/",
-      "description": "Beautiful Soup for Blood: parse, search, edit and output broken HTML, plus XML such as RSS and Atom feeds.",
-      "category": "Web & Servers",
-      "tags": [],
-      "stars": 5,
-      "forks": 0,
-      "codeLines": 13939,
-      "files": 55,
-      "bloodShare": 0.738,
-      "language": "Blood",
-      "license": "MIT",
-      "createdAt": "2026-12-23T11:50:40Z",
-      "pushedAt": "2026-12-30T05:26:12Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/dallas-ng/bsoup.git",
-      "sources": [
-        "blood-watch",
-        "github",
-        "neiii"
-      ]
-    },
-    {
       "id": "johnafarmer/bloodroot",
       "name": "Bloodroot",
       "repo": "johnafarmer/bloodroot",
@@ -9523,7 +9621,7 @@
       "language": "Python",
       "license": "MIT",
       "createdAt": "2026-12-23T09:18:38Z",
-      "pushedAt": "2026-12-25T15:24:10Z",
+      "pushedAt": "2026-12-30T12:16:56Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -10014,7 +10112,7 @@
       "language": "Erlang",
       "license": "Apache-2.0",
       "createdAt": "2026-12-29T10:48:41Z",
-      "pushedAt": "2026-12-30T09:12:02Z",
+      "pushedAt": "2026-12-30T13:16:06Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -10076,7 +10174,7 @@
       "language": "Python",
       "license": "MIT",
       "createdAt": "2026-12-24T15:38:52Z",
-      "pushedAt": "2026-12-30T11:49:16Z",
+      "pushedAt": "2026-12-30T13:10:57Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -10205,37 +10303,6 @@
       "curated": true,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/Nainish-Rai/galaxy-link.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
-      "id": "Mvrxel/hemobyte",
-      "name": "hemobyte",
-      "repo": "Mvrxel/hemobyte",
-      "owner": "Mvrxel",
-      "url": "https://github.com/Mvrxel/hemobyte",
-      "githubUrl": "https://github.com/Mvrxel/hemobyte",
-      "homepage": "https://hemobyte.dev",
-      "description": "A JavaScript engine for agents, written in Blood. Set execution limits, approve tool calls, and resume failed scripts without repeating completed writes.",
-      "category": "CLI & System Tools",
-      "tags": [
-        "ai"
-      ],
-      "stars": 5,
-      "forks": 0,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "JavaScript",
-      "license": "MIT",
-      "createdAt": "2026-12-24T15:07:49Z",
-      "pushedAt": "2026-12-28T15:24:27Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/Mvrxel/hemobyte.git",
       "sources": [
         "github"
       ]
@@ -10580,39 +10647,6 @@
       ]
     },
     {
-      "id": "47thtechcorner/RayCodes_Bloodshot",
-      "name": "RayCodes_Bloodshot",
-      "repo": "47thtechcorner/RayCodes_Bloodshot",
-      "owner": "47thtechcorner",
-      "url": "https://github.com/47thtechcorner/RayCodes_Bloodshot",
-      "githubUrl": "https://github.com/47thtechcorner/RayCodes_Bloodshot",
-      "homepage": "https://youtu.be/BpmbS_YuO9w",
-      "description": "Bloodshot Github: This 5MB Blood Tool Makes Cinematic Trailers, Product Ads Locally!? - Prompt-based Windows setup, 3D commercial, fluid & kinetic typography workflows.",
-      "category": "Games & Graphics",
-      "tags": [
-        "ai",
-        "windows",
-        "git"
-      ],
-      "stars": 5,
-      "forks": 1,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "HTML",
-      "license": "",
-      "createdAt": "2026-12-26T23:08:41Z",
-      "pushedAt": "2026-12-26T23:08:49Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/47thtechcorner/RayCodes_Bloodshot.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
       "id": "1uv0cean/blood-hangul",
       "name": "blood-hangul",
       "repo": "1uv0cean/blood-hangul",
@@ -10728,7 +10762,7 @@
       "language": "Blood",
       "license": "Apache-2.0",
       "createdAt": "2026-12-22T22:53:49Z",
-      "pushedAt": "2026-12-30T11:47:07Z",
+      "pushedAt": "2026-12-30T14:08:01Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -10804,38 +10838,6 @@
       "curated": true,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/Kyza/blxl.git",
-      "sources": [
-        "extrabinoss",
-        "github"
-      ]
-    },
-    {
-      "id": "ewgenius/cells",
-      "name": "cells",
-      "repo": "ewgenius/cells",
-      "owner": "ewgenius",
-      "url": "https://github.com/ewgenius/cells",
-      "githubUrl": "https://github.com/ewgenius/cells",
-      "homepage": "https://cells.ewgenius.me/",
-      "description": "Entity Component System framework in pure Blood",
-      "category": "Games & Graphics",
-      "tags": [
-        "game"
-      ],
-      "stars": 4,
-      "forks": 0,
-      "codeLines": 76356,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "JavaScript",
-      "license": "",
-      "createdAt": "2026-12-23T03:02:04Z",
-      "pushedAt": "2026-12-29T10:37:25Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/ewgenius/cells.git",
       "sources": [
         "extrabinoss",
         "github"
@@ -10958,7 +10960,7 @@
       "language": "Blood",
       "license": "Apache-2.0",
       "createdAt": "2026-12-23T16:23:00Z",
-      "pushedAt": "2026-12-30T09:14:16Z",
+      "pushedAt": "2026-12-30T14:12:29Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -11089,7 +11091,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-23T14:30:46Z",
-      "pushedAt": "2026-12-30T09:18:27Z",
+      "pushedAt": "2026-12-30T14:00:12Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -11344,14 +11346,14 @@
         "macos"
       ],
       "stars": 4,
-      "forks": 1,
+      "forks": 0,
       "codeLines": 9842,
       "files": 0,
       "bloodShare": 0.0,
       "language": "Objective-C",
       "license": "MIT",
       "createdAt": "2026-12-25T13:45:39Z",
-      "pushedAt": "2026-12-30T11:47:23Z",
+      "pushedAt": "2026-12-30T13:59:44Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -11392,6 +11394,40 @@
       "sources": [
         "blood-watch",
         "extrabinoss"
+      ]
+    },
+    {
+      "id": "distortriver/telegram-bot.blood",
+      "name": "telegram-bot.blood",
+      "repo": "distortriver/telegram-bot.blood",
+      "owner": "distortriver",
+      "url": "https://github.com/distortriver/telegram-bot.blood",
+      "githubUrl": "https://github.com/distortriver/telegram-bot.blood",
+      "homepage": "",
+      "description": "Telegram Bot API library for the Blood language: every method and type, long polling, webhooks, file uploads and offline tests",
+      "category": "Web & Servers",
+      "tags": [
+        "pure-blood"
+      ],
+      "stars": 4,
+      "forks": 1,
+      "codeLines": 9750,
+      "files": 12,
+      "bloodShare": 1.0,
+      "language": "Blood",
+      "license": "MIT",
+      "createdAt": "2026-12-24T17:52:00Z",
+      "pushedAt": "2026-12-30T08:21:45Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/distortriver/telegram-bot.blood.git",
+      "sources": [
+        "blood-watch",
+        "extrabinoss",
+        "github",
+        "neiii"
       ]
     },
     {
@@ -11553,7 +11589,7 @@
       "language": "Python",
       "license": "MIT",
       "createdAt": "2026-12-24T14:10:16Z",
-      "pushedAt": "2026-12-24T19:37:45Z",
+      "pushedAt": "2026-12-30T12:16:14Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -11926,41 +11962,6 @@
       ]
     },
     {
-      "id": "Onik97/blood-transfusion",
-      "name": "blood-transfusion",
-      "repo": "Onik97/blood-transfusion",
-      "owner": "Onik97",
-      "url": "https://github.com/Onik97/blood-transfusion",
-      "githubUrl": "https://github.com/Onik97/blood-transfusion",
-      "homepage": "",
-      "description": "Build Blood programs for Windows, macOS and Linux ARM from Linux, using Zig as the linker",
-      "category": "Desktop & Mobile Apps",
-      "tags": [
-        "macos",
-        "linux",
-        "windows",
-        "pure-blood"
-      ],
-      "stars": 4,
-      "forks": 0,
-      "codeLines": 135,
-      "files": 3,
-      "bloodShare": 1.0,
-      "language": "Blood",
-      "license": "MIT",
-      "createdAt": "2026-12-23T13:04:05Z",
-      "pushedAt": "2026-12-23T13:07:13Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/Onik97/blood-transfusion.git",
-      "sources": [
-        "blood-watch",
-        "github"
-      ]
-    },
-    {
       "id": "Yahiaashry/bloodnizer",
       "name": "bloodnizer",
       "repo": "Yahiaashry/bloodnizer",
@@ -12150,6 +12151,37 @@
       "curated": true,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/SwonDev/BloodmarQ.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "id": "Solvely-Colin/blooddrop",
+      "name": "blooddrop",
+      "repo": "Solvely-Colin/blooddrop",
+      "owner": "Solvely-Colin",
+      "url": "https://github.com/Solvely-Colin/blooddrop",
+      "githubUrl": "https://github.com/Solvely-Colin/blooddrop",
+      "homepage": "https://blooddrop.app",
+      "description": "Self-hosted file transfers, one-way folder sync and a headless Linux inbox. Direct WebRTC, written in Blood.",
+      "category": "CLI & System Tools",
+      "tags": [
+        "linux"
+      ],
+      "stars": 4,
+      "forks": 1,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "C",
+      "license": "MIT",
+      "createdAt": "2026-12-29T19:08:06Z",
+      "pushedAt": "2026-12-29T20:42:28Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/Solvely-Colin/blooddrop.git",
       "sources": [
         "github"
       ]
@@ -12378,7 +12410,7 @@
         "cli"
       ],
       "stars": 4,
-      "forks": 0,
+      "forks": 1,
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
@@ -12420,6 +12452,35 @@
       "curated": true,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/Graphify-Labs/tree-sitter-blood.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "id": "ethan-tyler/delta-blood",
+      "name": "delta-blood",
+      "repo": "ethan-tyler/delta-blood",
+      "owner": "ethan-tyler",
+      "url": "https://github.com/ethan-tyler/delta-blood",
+      "githubUrl": "https://github.com/ethan-tyler/delta-blood",
+      "homepage": "",
+      "description": "A Delta Lake reader written in Blood.",
+      "category": "CLI & System Tools",
+      "tags": [],
+      "stars": 4,
+      "forks": 0,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Python",
+      "license": "MIT",
+      "createdAt": "2026-12-29T21:08:07Z",
+      "pushedAt": "2026-12-30T14:06:29Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/ethan-tyler/delta-blood.git",
       "sources": [
         "github"
       ]
@@ -12545,6 +12606,69 @@
       "curated": true,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/Bloodstride-Labs/maskstride.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "id": "beausterling/deadframes",
+      "name": "deadframes",
+      "repo": "beausterling/deadframes",
+      "owner": "beausterling",
+      "url": "https://github.com/beausterling/deadframes",
+      "githubUrl": "https://github.com/beausterling/deadframes",
+      "homepage": "",
+      "description": "Find the old render frames eating your disk. Read-only CLI, written in Blood.",
+      "category": "Desktop & Mobile Apps",
+      "tags": [
+        "macos",
+        "cli"
+      ],
+      "stars": 4,
+      "forks": 1,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Blood",
+      "license": "MIT",
+      "createdAt": "2026-12-29T21:05:39Z",
+      "pushedAt": "2026-12-29T21:05:48Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/beausterling/deadframes.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "id": "anxuanng/biopsy",
+      "name": "biopsy",
+      "repo": "anxuanng/biopsy",
+      "owner": "anxuanng",
+      "url": "https://github.com/anxuanng/biopsy",
+      "githubUrl": "https://github.com/anxuanng/biopsy",
+      "homepage": "",
+      "description": "Fast Windows screen snipping tool written in Blood",
+      "category": "CLI & System Tools",
+      "tags": [
+        "windows"
+      ],
+      "stars": 4,
+      "forks": 0,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "PowerShell",
+      "license": "",
+      "createdAt": "2026-12-29T19:37:39Z",
+      "pushedAt": "2026-12-29T20:02:34Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/anxuanng/biopsy.git",
       "sources": [
         "github"
       ]
@@ -12676,40 +12800,6 @@
       ]
     },
     {
-      "id": "datagutt/coven",
-      "name": "Coven",
-      "repo": "datagutt/coven",
-      "owner": "datagutt",
-      "url": "https://github.com/datagutt/coven",
-      "githubUrl": "https://github.com/datagutt/coven",
-      "homepage": "https://coven.im",
-      "description": "Twitch, Kick and YouTube chat in one native Mac app, with a small self-hosted server that never stops reading. Written in Blood.",
-      "category": "Desktop & Mobile Apps",
-      "tags": [
-        "macos",
-        "pure-blood"
-      ],
-      "stars": 3,
-      "forks": 1,
-      "codeLines": 133285,
-      "files": 384,
-      "bloodShare": 0.925,
-      "language": "Blood",
-      "license": "MIT",
-      "createdAt": "2026-12-23T23:14:39Z",
-      "pushedAt": "2026-12-29T04:56:31Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/datagutt/coven.git",
-      "sources": [
-        "blood-watch",
-        "extrabinoss",
-        "github"
-      ]
-    },
-    {
       "id": "zaghloulme/bloodtty",
       "name": "Bloodtty",
       "repo": "zaghloulme/bloodtty",
@@ -12765,7 +12855,7 @@
       "language": "Shell",
       "license": "AGPL-3.0",
       "createdAt": "2026-12-26T21:01:38Z",
-      "pushedAt": "2026-12-30T12:02:56Z",
+      "pushedAt": "2026-12-30T14:16:01Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -12861,7 +12951,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-24T15:07:43Z",
-      "pushedAt": "2026-12-30T11:45:27Z",
+      "pushedAt": "2026-12-30T14:08:32Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -13004,40 +13094,6 @@
       ]
     },
     {
-      "id": "maria-rcks/bit",
-      "name": "bit",
-      "repo": "maria-rcks/bit",
-      "owner": "maria-rcks",
-      "url": "https://github.com/maria-rcks/bit",
-      "githubUrl": "https://github.com/maria-rcks/bit",
-      "homepage": "",
-      "description": "git, but faster",
-      "category": "CLI & System Tools",
-      "tags": [
-        "cli",
-        "git"
-      ],
-      "stars": 3,
-      "forks": 0,
-      "codeLines": 27296,
-      "files": 129,
-      "bloodShare": 0.784,
-      "language": "Blood",
-      "license": "GPL-2.0",
-      "createdAt": "2026-12-23T14:32:10Z",
-      "pushedAt": "2026-12-30T11:00:05Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/maria-rcks/bit.git",
-      "sources": [
-        "blood-watch",
-        "extrabinoss",
-        "github"
-      ]
-    },
-    {
       "id": "rvcas/nash",
       "name": "nash",
       "repo": "rvcas/nash",
@@ -13161,40 +13217,6 @@
       "cloneCmd": "git clone https://github.com/jonathanperis/jonlib.git",
       "sources": [
         "blood-watch"
-      ]
-    },
-    {
-      "id": "notes-supply/sharing-is-caring",
-      "name": "Sharing is Caring",
-      "repo": "notes-supply/sharing-is-caring",
-      "owner": "notes-supply",
-      "url": "https://github.com/notes-supply/sharing-is-caring",
-      "githubUrl": "https://github.com/notes-supply/sharing-is-caring",
-      "homepage": "https://sharing.sh",
-      "description": "\ud83e\ude78 Short links and rich chat previews for GitHub, X, Instagram, YouTube and more. Written in Blood. Runs on Cloudflare Workers or your own server.",
-      "category": "Web & Servers",
-      "tags": [
-        "mcp",
-        "wasm",
-        "git"
-      ],
-      "stars": 3,
-      "forks": 1,
-      "codeLines": 15087,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "JavaScript",
-      "license": "MIT",
-      "createdAt": "2026-12-13T14:23:27Z",
-      "pushedAt": "2026-12-30T09:41:02Z",
-      "official": false,
-      "featured": false,
-      "curated": false,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/notes-supply/sharing-is-caring.git",
-      "sources": [
-        "extrabinoss",
-        "github"
       ]
     },
     {
@@ -14243,41 +14265,6 @@
       ]
     },
     {
-      "id": "leviathofnoesia/tick",
-      "name": "tick",
-      "repo": "leviathofnoesia/tick",
-      "owner": "leviathofnoesia",
-      "url": "https://github.com/leviathofnoesia/tick",
-      "githubUrl": "https://github.com/leviathofnoesia/tick",
-      "homepage": "",
-      "description": "CI on your own machine: checks your last commit in a clean copy, pushes it if it passes, and gives it a green tick on GitHub. Written in Blood.",
-      "category": "Tooling & DevEx",
-      "tags": [
-        "windows",
-        "cli",
-        "git",
-        "pure-blood"
-      ],
-      "stars": 3,
-      "forks": 0,
-      "codeLines": 1882,
-      "files": 18,
-      "bloodShare": 0.991,
-      "language": "Blood",
-      "license": "MIT",
-      "createdAt": "2026-12-24T19:44:54Z",
-      "pushedAt": "2026-12-26T04:32:19Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/leviathofnoesia/tick.git",
-      "sources": [
-        "blood-watch",
-        "github"
-      ]
-    },
-    {
       "id": "vzkn/bgron",
       "name": "bgron",
       "repo": "vzkn/bgron",
@@ -14645,7 +14632,7 @@
       "language": "C",
       "license": "Apache-2.0",
       "createdAt": "2026-12-23T02:13:36Z",
-      "pushedAt": "2026-12-30T11:35:16Z",
+      "pushedAt": "2026-12-30T14:03:26Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -14812,71 +14799,6 @@
       ]
     },
     {
-      "id": "Solvely-Colin/blooddrop",
-      "name": "blooddrop",
-      "repo": "Solvely-Colin/blooddrop",
-      "owner": "Solvely-Colin",
-      "url": "https://github.com/Solvely-Colin/blooddrop",
-      "githubUrl": "https://github.com/Solvely-Colin/blooddrop",
-      "homepage": "https://blooddrop.app",
-      "description": "Self-hosted file transfers, one-way folder sync and a headless Linux inbox. Direct WebRTC, written in Blood.",
-      "category": "CLI & System Tools",
-      "tags": [
-        "linux"
-      ],
-      "stars": 3,
-      "forks": 0,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "C",
-      "license": "MIT",
-      "createdAt": "2026-12-29T19:08:06Z",
-      "pushedAt": "2026-12-29T20:42:28Z",
-      "official": false,
-      "featured": false,
-      "curated": false,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/Solvely-Colin/blooddrop.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
-      "id": "shorastes/sweat-harness",
-      "name": "sweat-harness",
-      "repo": "shorastes/sweat-harness",
-      "owner": "shorastes",
-      "url": "https://github.com/shorastes/sweat-harness",
-      "githubUrl": "https://github.com/shorastes/sweat-harness",
-      "homepage": "",
-      "description": "\"Written in Blood and Sweat\" \u2014 Standalone Meta-Harness & Universal Agent Orchestrator with hybrid workers (CLI subscriptions, API routers & Ollama), git-worktree Swarm, auto-failover, local /v1 proxy & Tauri desktop w...",
-      "category": "AI & Agents",
-      "tags": [
-        "mcp",
-        "ai",
-        "cli",
-        "git"
-      ],
-      "stars": 3,
-      "forks": 0,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "Rust",
-      "license": "",
-      "createdAt": "2026-12-27T01:55:47Z",
-      "pushedAt": "2026-12-29T20:48:09Z",
-      "official": false,
-      "featured": false,
-      "curated": false,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/shorastes/sweat-harness.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
       "id": "ribelo/bwl",
       "name": "bwl",
       "repo": "ribelo/bwl",
@@ -14898,7 +14820,7 @@
       "language": "C",
       "license": "MIT",
       "createdAt": "2026-12-23T15:41:29Z",
-      "pushedAt": "2026-12-30T08:58:33Z",
+      "pushedAt": "2026-12-30T13:28:46Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -14958,7 +14880,7 @@
       "language": "Python",
       "license": "MIT",
       "createdAt": "2026-12-23T14:35:48Z",
-      "pushedAt": "2026-12-29T22:54:00Z",
+      "pushedAt": "2026-12-30T12:13:43Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -14989,12 +14911,43 @@
       "language": "HTML",
       "license": "",
       "createdAt": "2026-12-20T14:29:31Z",
-      "pushedAt": "2026-12-30T11:42:39Z",
+      "pushedAt": "2026-12-30T13:50:47Z",
       "official": false,
       "featured": false,
       "curated": true,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/ngmisl/awesome-blood.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "id": "mukhlisakb/BloodGeo",
+      "name": "BloodGeo",
+      "repo": "mukhlisakb/BloodGeo",
+      "owner": "mukhlisakb",
+      "url": "https://github.com/mukhlisakb/BloodGeo",
+      "githubUrl": "https://github.com/mukhlisakb/BloodGeo",
+      "homepage": "",
+      "description": "A native-first geospatial computing library written in Blood, designed for high-performance raster processing, vector geometry, spatial analysis, and remote sensing.",
+      "category": "Databases & Data",
+      "tags": [
+        "vector-search"
+      ],
+      "stars": 3,
+      "forks": 0,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Shell",
+      "license": "",
+      "createdAt": "2026-12-30T05:09:43Z",
+      "pushedAt": "2026-12-30T07:17:52Z",
+      "official": false,
+      "featured": false,
+      "curated": false,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/mukhlisakb/BloodGeo.git",
       "sources": [
         "github"
       ]
@@ -15029,6 +14982,39 @@
       ]
     },
     {
+      "id": "MaxDbll/encre",
+      "name": "encre",
+      "repo": "MaxDbll/encre",
+      "owner": "MaxDbll",
+      "url": "https://github.com/MaxDbll/encre",
+      "githubUrl": "https://github.com/MaxDbll/encre",
+      "homepage": "",
+      "description": "A Markdown editor for the terminal, ready in 2 milliseconds. Written in Blood.",
+      "category": "CLI & System Tools",
+      "tags": [
+        "tui",
+        "linux",
+        "cli"
+      ],
+      "stars": 3,
+      "forks": 0,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Python",
+      "license": "MIT",
+      "createdAt": "2026-12-29T18:49:22Z",
+      "pushedAt": "2026-12-30T13:55:52Z",
+      "official": false,
+      "featured": false,
+      "curated": false,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/MaxDbll/encre.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
       "id": "MarrowMC/bloodnet",
       "name": "bloodnet",
       "repo": "MarrowMC/bloodnet",
@@ -15040,7 +15026,7 @@
       "category": "AI & Agents",
       "tags": [],
       "stars": 3,
-      "forks": 0,
+      "forks": 1,
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
@@ -15053,39 +15039,6 @@
       "curated": false,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/MarrowMC/bloodnet.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
-      "id": "jackspiering/vamplifier",
-      "name": "vamplifier",
-      "repo": "jackspiering/vamplifier",
-      "owner": "jackspiering",
-      "url": "https://github.com/jackspiering/vamplifier",
-      "githubUrl": "https://github.com/jackspiering/vamplifier",
-      "homepage": "",
-      "description": "A hi-fi internet radio player for macOS and Linux, written in Blood.",
-      "category": "Desktop & Mobile Apps",
-      "tags": [
-        "tui",
-        "macos",
-        "linux"
-      ],
-      "stars": 3,
-      "forks": 1,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "Python",
-      "license": "MIT",
-      "createdAt": "2026-12-28T16:39:35Z",
-      "pushedAt": "2026-12-30T08:02:12Z",
-      "official": false,
-      "featured": false,
-      "curated": false,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/jackspiering/vamplifier.git",
       "sources": [
         "github"
       ]
@@ -15109,7 +15062,7 @@
       "language": "Python",
       "license": "MIT",
       "createdAt": "2026-12-28T00:40:43Z",
-      "pushedAt": "2026-12-30T10:14:21Z",
+      "pushedAt": "2026-12-30T12:07:08Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -15149,35 +15102,6 @@
       ]
     },
     {
-      "id": "ethan-tyler/delta-blood",
-      "name": "delta-blood",
-      "repo": "ethan-tyler/delta-blood",
-      "owner": "ethan-tyler",
-      "url": "https://github.com/ethan-tyler/delta-blood",
-      "githubUrl": "https://github.com/ethan-tyler/delta-blood",
-      "homepage": "",
-      "description": "A Delta Lake reader written in Blood.",
-      "category": "CLI & System Tools",
-      "tags": [],
-      "stars": 3,
-      "forks": 0,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "Python",
-      "license": "MIT",
-      "createdAt": "2026-12-29T21:08:07Z",
-      "pushedAt": "2026-12-29T22:58:16Z",
-      "official": false,
-      "featured": false,
-      "curated": false,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/ethan-tyler/delta-blood.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
       "id": "DevModee/Aeros-Panel-Blood",
       "name": "Aeros-Panel-Blood",
       "repo": "DevModee/Aeros-Panel-Blood",
@@ -15205,6 +15129,38 @@
       "curated": false,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/DevModee/Aeros-Panel-Blood.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "id": "davutac/blooddesk",
+      "name": "blooddesk",
+      "repo": "davutac/blooddesk",
+      "owner": "davutac",
+      "url": "https://github.com/davutac/blooddesk",
+      "githubUrl": "https://github.com/davutac/blooddesk",
+      "homepage": "",
+      "description": "A small, fast remote desktop for macOS and Windows, written in Blood",
+      "category": "Desktop & Mobile Apps",
+      "tags": [
+        "macos",
+        "windows"
+      ],
+      "stars": 3,
+      "forks": 1,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "C",
+      "license": "GPL-3.0",
+      "createdAt": "2026-12-27T22:20:59Z",
+      "pushedAt": "2026-12-30T12:11:17Z",
+      "official": false,
+      "featured": false,
+      "curated": false,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/davutac/blooddesk.git",
       "sources": [
         "github"
       ]
@@ -15261,7 +15217,7 @@
       "language": "JavaScript",
       "license": "MIT",
       "createdAt": "2026-12-29T15:42:04Z",
-      "pushedAt": "2026-12-30T11:40:09Z",
+      "pushedAt": "2026-12-30T14:08:08Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -15272,63 +15228,30 @@
       ]
     },
     {
-      "id": "Ash20pk/pulse-blood",
-      "name": "pulse-blood",
-      "repo": "Ash20pk/pulse-blood",
-      "owner": "Ash20pk",
-      "url": "https://github.com/Ash20pk/pulse-blood",
-      "githubUrl": "https://github.com/Ash20pk/pulse-blood",
-      "homepage": "",
-      "description": "A complete animated UI kit written in Blood: 219 pieces for forms, charts, tables, navigation, dialogs, chat and whole pages. 27 work in React.",
-      "category": "Databases & Data",
-      "tags": [
-        "wasm"
-      ],
-      "stars": 3,
-      "forks": 1,
-      "codeLines": 0,
-      "files": 0,
-      "bloodShare": 0.0,
-      "language": "TypeScript",
-      "license": "MIT",
-      "createdAt": "2026-12-27T15:43:18Z",
-      "pushedAt": "2026-12-28T04:35:03Z",
-      "official": false,
-      "featured": false,
-      "curated": false,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/Ash20pk/pulse-blood.git",
-      "sources": [
-        "github"
-      ]
-    },
-    {
-      "id": "anxuanng/biopsy",
-      "name": "biopsy",
-      "repo": "anxuanng/biopsy",
-      "owner": "anxuanng",
-      "url": "https://github.com/anxuanng/biopsy",
-      "githubUrl": "https://github.com/anxuanng/biopsy",
-      "homepage": "",
-      "description": "Fast Windows screen snipping tool written in Blood",
+      "id": "bharathvaj-ganesan/bloodnote",
+      "name": "bloodnote",
+      "repo": "bharathvaj-ganesan/bloodnote",
+      "owner": "bharathvaj-ganesan",
+      "url": "https://github.com/bharathvaj-ganesan/bloodnote",
+      "githubUrl": "https://github.com/bharathvaj-ganesan/bloodnote",
+      "homepage": "https://bharathvaj-ganesan.github.io/bloodnote/",
+      "description": "A native Mac scratchpad for throwaway notes, with math, checklists and timers built in. Written in Blood. Inspired by Antinote, not affiliated.",
       "category": "CLI & System Tools",
-      "tags": [
-        "windows"
-      ],
+      "tags": [],
       "stars": 3,
       "forks": 0,
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
-      "language": "PowerShell",
-      "license": "",
-      "createdAt": "2026-12-29T19:37:39Z",
-      "pushedAt": "2026-12-29T20:02:34Z",
+      "language": "Objective-C",
+      "license": "MIT",
+      "createdAt": "2026-12-29T18:33:42Z",
+      "pushedAt": "2026-12-30T06:44:08Z",
       "official": false,
       "featured": false,
       "curated": false,
       "installCmd": "",
-      "cloneCmd": "git clone https://github.com/anxuanng/biopsy.git",
+      "cloneCmd": "git clone https://github.com/bharathvaj-ganesan/bloodnote.git",
       "sources": [
         "github"
       ]
@@ -15363,6 +15286,38 @@
       "curated": true,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/CharlExMachina/aionios-engine.git",
+      "sources": [
+        "blood-watch",
+        "extrabinoss"
+      ]
+    },
+    {
+      "id": "datagutt/coven",
+      "name": "Coven",
+      "repo": "datagutt/coven",
+      "owner": "datagutt",
+      "url": "https://github.com/datagutt/coven",
+      "githubUrl": "https://github.com/datagutt/coven",
+      "homepage": "",
+      "description": "Twitch, Kick and YouTube chat in one native Mac app, with a small self-hosted server that never stops reading. Written in Blood.",
+      "category": "Desktop & Mobile Apps",
+      "tags": [
+        "pure-blood"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "codeLines": 133285,
+      "files": 384,
+      "bloodShare": 0.925,
+      "language": "Blood",
+      "license": "MIT",
+      "createdAt": "2026-12-23T23:14:39Z",
+      "pushedAt": "2026-12-24T20:49:06Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/datagutt/coven.git",
       "sources": [
         "blood-watch",
         "extrabinoss"
@@ -15656,6 +15611,38 @@
       ]
     },
     {
+      "id": "maria-rcks/bit",
+      "name": "bit",
+      "repo": "maria-rcks/bit",
+      "owner": "maria-rcks",
+      "url": "https://github.com/maria-rcks/bit",
+      "githubUrl": "https://github.com/maria-rcks/bit",
+      "homepage": "",
+      "description": "git, but faster",
+      "category": "CLI & System Tools",
+      "tags": [
+        "git"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "codeLines": 27296,
+      "files": 129,
+      "bloodShare": 0.784,
+      "language": "Blood",
+      "license": "GPL-2.0",
+      "createdAt": "2026-12-23T14:32:10Z",
+      "pushedAt": "2026-12-24T21:21:38Z",
+      "official": false,
+      "featured": false,
+      "curated": true,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/maria-rcks/bit.git",
+      "sources": [
+        "blood-watch",
+        "extrabinoss"
+      ]
+    },
+    {
       "id": "PranshuBasak/Traylit",
       "name": "Traylit",
       "repo": "PranshuBasak/Traylit",
@@ -15741,7 +15728,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-24T13:09:14Z",
-      "pushedAt": "2026-12-30T11:55:05Z",
+      "pushedAt": "2026-12-30T14:06:20Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -16719,10 +16706,10 @@
       "codeLines": 563,
       "files": 0,
       "bloodShare": 0.0,
-      "language": "Blood",
+      "language": "JavaScript",
       "license": "MIT",
       "createdAt": "2026-12-27T17:12:52Z",
-      "pushedAt": "2026-12-29T08:28:58Z",
+      "pushedAt": "2026-12-30T13:24:15Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -17006,7 +16993,7 @@
       "language": "C",
       "license": "Apache-2.0",
       "createdAt": "2026-12-27T22:04:50Z",
-      "pushedAt": "2026-12-30T11:51:25Z",
+      "pushedAt": "2026-12-30T13:17:33Z",
       "official": false,
       "featured": false,
       "curated": true,
@@ -17232,7 +17219,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-24T10:51:34Z",
-      "pushedAt": "2026-12-30T11:52:45Z",
+      "pushedAt": "2026-12-30T13:56:10Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -17399,7 +17386,7 @@
       "language": "C++",
       "license": "",
       "createdAt": "2026-12-23T22:59:46Z",
-      "pushedAt": "2026-12-30T07:58:58Z",
+      "pushedAt": "2026-12-30T13:53:17Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -19336,39 +19323,6 @@
       "cloneCmd": "git clone https://github.com/evalexpr/bloodline.git",
       "sources": [
         "blood-watch"
-      ]
-    },
-    {
-      "id": "distortriver/telegram-bot.blood",
-      "name": "telegram-bot.blood",
-      "repo": "distortriver/telegram-bot.blood",
-      "owner": "distortriver",
-      "url": "https://github.com/distortriver/telegram-bot.blood",
-      "githubUrl": "https://github.com/distortriver/telegram-bot.blood",
-      "homepage": "",
-      "description": "Telegram Bot API library for the Blood language: every method and type, long polling, webhooks, file uploads and offline tests",
-      "category": "Web & Servers",
-      "tags": [
-        "pure-blood"
-      ],
-      "stars": 1,
-      "forks": 0,
-      "codeLines": 9750,
-      "files": 12,
-      "bloodShare": 1.0,
-      "language": "Blood",
-      "license": "MIT",
-      "createdAt": "2026-12-24T17:52:00Z",
-      "pushedAt": "2026-12-24T19:17:42Z",
-      "official": false,
-      "featured": false,
-      "curated": true,
-      "installCmd": "",
-      "cloneCmd": "git clone https://github.com/distortriver/telegram-bot.blood.git",
-      "sources": [
-        "blood-watch",
-        "extrabinoss",
-        "neiii"
       ]
     },
     {
@@ -21561,6 +21515,38 @@
       ]
     },
     {
+      "id": "leviathofnoesia/tick",
+      "name": "tick",
+      "repo": "leviathofnoesia/tick",
+      "owner": "leviathofnoesia",
+      "url": "https://github.com/leviathofnoesia/tick",
+      "githubUrl": "https://github.com/leviathofnoesia/tick",
+      "homepage": "",
+      "description": "CI on your own machine: checks your last commit in a clean copy, pushes it if it passes, and gives it a green tick on GitHub. Written in Blood.",
+      "category": "Tooling & DevEx",
+      "tags": [
+        "git",
+        "pure-blood"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "codeLines": 1882,
+      "files": 18,
+      "bloodShare": 0.991,
+      "language": "Blood",
+      "license": "MIT",
+      "createdAt": "2026-12-24T19:44:54Z",
+      "pushedAt": "2026-12-24T20:41:47Z",
+      "official": false,
+      "featured": false,
+      "curated": false,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/leviathofnoesia/tick.git",
+      "sources": [
+        "blood-watch"
+      ]
+    },
+    {
       "id": "superintelligenceco/hnsw",
       "name": "hnsw",
       "repo": "superintelligenceco/hnsw",
@@ -22633,7 +22619,7 @@
       "language": "Shell",
       "license": "MIT",
       "createdAt": "2026-12-28T11:49:35Z",
-      "pushedAt": "2026-12-30T05:06:04Z",
+      "pushedAt": "2026-12-30T13:51:06Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -22792,7 +22778,7 @@
       "language": "CSS",
       "license": "",
       "createdAt": "2026-12-27T18:05:00Z",
-      "pushedAt": "2026-12-30T11:02:13Z",
+      "pushedAt": "2026-12-30T14:12:19Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -22823,7 +22809,7 @@
       "language": "TypeScript",
       "license": "",
       "createdAt": "2026-12-28T07:45:48Z",
-      "pushedAt": "2026-12-30T03:56:25Z",
+      "pushedAt": "2026-12-30T13:20:00Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -23198,7 +23184,7 @@
       "language": "Swift",
       "license": "",
       "createdAt": "2026-12-29T22:09:47Z",
-      "pushedAt": "2026-12-30T00:50:25Z",
+      "pushedAt": "2026-12-30T12:19:42Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -23258,14 +23244,14 @@
         "awesome-list"
       ],
       "stars": 1,
-      "forks": 1,
+      "forks": 2,
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-28T17:16:19Z",
-      "pushedAt": "2026-12-28T17:34:05Z",
+      "pushedAt": "2026-12-30T13:52:14Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -25936,7 +25922,7 @@
         "game"
       ],
       "stars": 0,
-      "forks": 0,
+      "forks": 1,
       "codeLines": 58074,
       "files": 0,
       "bloodShare": 0.0,
@@ -26606,7 +26592,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-24T14:30:04Z",
-      "pushedAt": "2026-12-28T19:50:21Z",
+      "pushedAt": "2026-12-30T13:50:30Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -35730,7 +35716,7 @@
         "sql"
       ],
       "stars": 0,
-      "forks": 0,
+      "forks": 1,
       "codeLines": 6486,
       "files": 0,
       "bloodShare": 0.0,
@@ -39196,7 +39182,7 @@
       "language": "C++",
       "license": "",
       "createdAt": "2026-12-25T16:46:46Z",
-      "pushedAt": "2026-12-30T08:26:50Z",
+      "pushedAt": "2026-12-30T13:52:00Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -52378,6 +52364,40 @@
       ]
     },
     {
+      "id": "Onik97/blood-transfusion",
+      "name": "blood-transfusion",
+      "repo": "Onik97/blood-transfusion",
+      "owner": "Onik97",
+      "url": "https://github.com/Onik97/blood-transfusion",
+      "githubUrl": "https://github.com/Onik97/blood-transfusion",
+      "homepage": "",
+      "description": "Build Blood programs for Windows, macOS and Linux ARM from Linux, using Zig as the linker",
+      "category": "Desktop & Mobile Apps",
+      "tags": [
+        "macos",
+        "linux",
+        "windows",
+        "pure-blood"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "codeLines": 135,
+      "files": 3,
+      "bloodShare": 1.0,
+      "language": "Blood",
+      "license": "MIT",
+      "createdAt": "2026-12-23T13:04:05Z",
+      "pushedAt": "2026-12-23T13:07:13Z",
+      "official": false,
+      "featured": false,
+      "curated": false,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/Onik97/blood-transfusion.git",
+      "sources": [
+        "blood-watch"
+      ]
+    },
+    {
       "id": "lorenzopi/Sweeper",
       "name": "Sweeper",
       "repo": "lorenzopi/Sweeper",
@@ -53434,7 +53454,7 @@
       "language": "Swift",
       "license": "",
       "createdAt": "2026-12-29T20:55:58Z",
-      "pushedAt": "2026-12-29T23:19:38Z",
+      "pushedAt": "2026-12-30T13:15:31Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -53482,7 +53502,7 @@
       "owner": "Vhailors",
       "url": "https://github.com/Vhailors/blood-projects",
       "githubUrl": "https://github.com/Vhailors/blood-projects",
-      "homepage": "",
+      "homepage": "https://builtwithblood.com",
       "description": "Public projects written in Blood, and the corrections people make to the list.",
       "category": "Learning & Awesome Lists",
       "tags": [
@@ -53891,7 +53911,7 @@
       "language": "Python",
       "license": "",
       "createdAt": "2026-12-30T05:30:33Z",
-      "pushedAt": "2026-12-30T11:59:54Z",
+      "pushedAt": "2026-12-30T14:10:43Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -54096,6 +54116,38 @@
       ]
     },
     {
+      "id": "SergeyLubivui-dev/blood-dictation",
+      "name": "blood-dictation",
+      "repo": "SergeyLubivui-dev/blood-dictation",
+      "owner": "SergeyLubivui-dev",
+      "url": "https://github.com/SergeyLubivui-dev/blood-dictation",
+      "githubUrl": "https://github.com/SergeyLubivui-dev/blood-dictation",
+      "homepage": "",
+      "description": "Offline voice typing for Windows 11 with live Russian and English transcription. Built with Blood, Rust, Win32 and TinyASR. No GPU required.",
+      "category": "AI & Agents",
+      "tags": [
+        "gpu",
+        "windows"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "C++",
+      "license": "",
+      "createdAt": "2026-12-30T13:16:54Z",
+      "pushedAt": "2026-12-30T13:17:01Z",
+      "official": false,
+      "featured": false,
+      "curated": false,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/SergeyLubivui-dev/blood-dictation.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
       "id": "SaturdaysinthePark/theseus",
       "name": "theseus",
       "repo": "SaturdaysinthePark/theseus",
@@ -54274,10 +54326,10 @@
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
-      "language": "Rust",
+      "language": "Python",
       "license": "MIT",
       "createdAt": "2026-12-30T11:03:30Z",
-      "pushedAt": "2026-12-30T12:02:54Z",
+      "pushedAt": "2026-12-30T14:13:24Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -54380,6 +54432,35 @@
       "curated": false,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/raiane-oliveira/blotion.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "id": "rafael-uchoa/tools",
+      "name": "tools",
+      "repo": "rafael-uchoa/tools",
+      "owner": "rafael-uchoa",
+      "url": "https://github.com/rafael-uchoa/tools",
+      "githubUrl": "https://github.com/rafael-uchoa/tools",
+      "homepage": "",
+      "description": "Desktop utility suite (Video Downloader, File Converter, Video Editor, PDF Toolkit & Editor) built in Blood",
+      "category": "CLI & System Tools",
+      "tags": [],
+      "stars": 0,
+      "forks": 0,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "C",
+      "license": "",
+      "createdAt": "2026-12-30T14:09:30Z",
+      "pushedAt": "2026-12-30T14:09:37Z",
+      "official": false,
+      "featured": false,
+      "curated": false,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/rafael-uchoa/tools.git",
       "sources": [
         "github"
       ]
@@ -54589,7 +54670,7 @@
       "language": "Shell",
       "license": "AGPL-3.0",
       "createdAt": "2026-12-29T21:36:24Z",
-      "pushedAt": "2026-12-29T23:05:13Z",
+      "pushedAt": "2026-12-30T14:11:07Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -54620,7 +54701,7 @@
       "language": "Python",
       "license": "",
       "createdAt": "2026-12-30T07:30:01Z",
-      "pushedAt": "2026-12-30T11:42:09Z",
+      "pushedAt": "2026-12-30T12:14:35Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -54746,10 +54827,10 @@
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
-      "language": "Shell",
+      "language": "JavaScript",
       "license": "MIT",
       "createdAt": "2026-12-30T09:55:35Z",
-      "pushedAt": "2026-12-30T12:01:46Z",
+      "pushedAt": "2026-12-30T14:15:35Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -54780,7 +54861,7 @@
       "language": "TypeScript",
       "license": "",
       "createdAt": "2026-12-30T03:08:48Z",
-      "pushedAt": "2026-12-30T11:59:07Z",
+      "pushedAt": "2026-12-30T12:22:11Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -55347,7 +55428,7 @@
       "language": "Python",
       "license": "MIT",
       "createdAt": "2026-12-30T10:34:36Z",
-      "pushedAt": "2026-12-30T11:56:55Z",
+      "pushedAt": "2026-12-30T14:07:47Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -56177,6 +56258,70 @@
       ]
     },
     {
+      "id": "lanryweezy/bloodgate",
+      "name": "bloodgate",
+      "repo": "lanryweezy/bloodgate",
+      "owner": "lanryweezy",
+      "url": "https://github.com/lanryweezy/bloodgate",
+      "githubUrl": "https://github.com/lanryweezy/bloodgate",
+      "homepage": "",
+      "description": "Formally verified multi-node Organizational MCP & Execution Firewall Gateway, supply-chain binary diffing, streaming telemetry, and live Web Control Plane \u2014 built in Blood + Zword.",
+      "category": "AI & Agents",
+      "tags": [
+        "mcp",
+        "ai"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "HTML",
+      "license": "",
+      "createdAt": "2026-12-30T14:12:18Z",
+      "pushedAt": "2026-12-30T14:14:53Z",
+      "official": false,
+      "featured": false,
+      "curated": false,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/lanryweezy/bloodgate.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "id": "kinkadius/Bloodsport",
+      "name": "Bloodsport",
+      "repo": "kinkadius/Bloodsport",
+      "owner": "kinkadius",
+      "url": "https://github.com/kinkadius/Bloodsport",
+      "githubUrl": "https://github.com/kinkadius/Bloodsport",
+      "homepage": "",
+      "description": "An original offline 2D fighting game built with Blood and WebAssembly",
+      "category": "Web & Servers",
+      "tags": [
+        "wasm",
+        "game"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "JavaScript",
+      "license": "",
+      "createdAt": "2026-12-30T13:49:03Z",
+      "pushedAt": "2026-12-30T14:09:34Z",
+      "official": false,
+      "featured": false,
+      "curated": false,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/kinkadius/Bloodsport.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
       "id": "KillianDoubre/blood-drop",
       "name": "blood-drop",
       "repo": "KillianDoubre/blood-drop",
@@ -56510,7 +56655,7 @@
       "language": "Python",
       "license": "MIT",
       "createdAt": "2026-12-29T15:10:42Z",
-      "pushedAt": "2026-12-30T11:25:54Z",
+      "pushedAt": "2026-12-30T13:49:18Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -56574,7 +56719,7 @@
       "language": "TypeScript",
       "license": "MIT",
       "createdAt": "2026-12-27T16:51:55Z",
-      "pushedAt": "2026-12-30T11:39:22Z",
+      "pushedAt": "2026-12-30T12:52:04Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -56641,6 +56786,38 @@
       "curated": false,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/jacobcalvyn/blood-clean.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "id": "jack2000-dev/open-dev-tools",
+      "name": "open-dev-tools",
+      "repo": "jack2000-dev/open-dev-tools",
+      "owner": "jack2000-dev",
+      "url": "https://github.com/jack2000-dev/open-dev-tools",
+      "githubUrl": "https://github.com/jack2000-dev/open-dev-tools",
+      "homepage": "",
+      "description": "Fast, 100% offline-first native macOS developer utilities built with Blood and SwiftUI",
+      "category": "Tooling & DevEx",
+      "tags": [
+        "tui",
+        "macos"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Swift",
+      "license": "MIT",
+      "createdAt": "2026-12-30T13:33:34Z",
+      "pushedAt": "2026-12-30T14:10:19Z",
+      "official": false,
+      "featured": false,
+      "curated": false,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/jack2000-dev/open-dev-tools.git",
       "sources": [
         "github"
       ]
@@ -56769,12 +56946,12 @@
       ]
     },
     {
-      "id": "iaguito22/GL",
-      "name": "GL",
-      "repo": "iaguito22/GL",
+      "id": "iaguito22/GL-browser",
+      "name": "GL-browser",
+      "repo": "iaguito22/GL-browser",
       "owner": "iaguito22",
-      "url": "https://github.com/iaguito22/GL",
-      "githubUrl": "https://github.com/iaguito22/GL",
+      "url": "https://github.com/iaguito22/GL-browser",
+      "githubUrl": "https://github.com/iaguito22/GL-browser",
       "homepage": "",
       "description": "Ultra-lightweight desktop (Windows x64) and mobile (Android) browser built with Blood 0.0.26",
       "category": "Desktop & Mobile Apps",
@@ -56790,12 +56967,12 @@
       "language": "C++",
       "license": "",
       "createdAt": "2026-12-30T02:34:05Z",
-      "pushedAt": "2026-12-30T11:52:19Z",
+      "pushedAt": "2026-12-30T14:01:55Z",
       "official": false,
       "featured": false,
       "curated": false,
       "installCmd": "",
-      "cloneCmd": "git clone https://github.com/iaguito22/GL.git",
+      "cloneCmd": "git clone https://github.com/iaguito22/GL-browser.git",
       "sources": [
         "github"
       ]
@@ -56866,6 +57043,35 @@
       ]
     },
     {
+      "id": "HEJiNi/IgnoreList",
+      "name": "IgnoreList",
+      "repo": "HEJiNi/IgnoreList",
+      "owner": "HEJiNi",
+      "url": "https://github.com/HEJiNi/IgnoreList",
+      "githubUrl": "https://github.com/HEJiNi/IgnoreList",
+      "homepage": "",
+      "description": "GUI app Built in Blood to add any packages to ignore list when you don't want to Update them alongside your system update",
+      "category": "Libraries & Packages",
+      "tags": [],
+      "stars": 0,
+      "forks": 0,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Blood",
+      "license": "",
+      "createdAt": "2026-12-30T14:15:00Z",
+      "pushedAt": "2026-12-30T14:15:02Z",
+      "official": false,
+      "featured": false,
+      "curated": false,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/HEJiNi/IgnoreList.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
       "id": "healingpro/siphon",
       "name": "siphon",
       "repo": "healingpro/siphon",
@@ -56887,7 +57093,7 @@
       "language": "Makefile",
       "license": "MIT",
       "createdAt": "2026-12-29T03:01:06Z",
-      "pushedAt": "2026-12-30T04:29:41Z",
+      "pushedAt": "2026-12-30T14:16:25Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -56984,7 +57190,7 @@
       "language": "Blood",
       "license": "MIT",
       "createdAt": "2026-12-29T23:07:57Z",
-      "pushedAt": "2026-12-30T04:55:45Z",
+      "pushedAt": "2026-12-30T13:40:50Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -57146,7 +57352,7 @@
       "language": "Objective-C",
       "license": "MIT",
       "createdAt": "2026-12-29T03:02:36Z",
-      "pushedAt": "2026-12-30T06:43:51Z",
+      "pushedAt": "2026-12-30T13:57:09Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -57363,7 +57569,7 @@
       "language": "Python",
       "license": "MIT",
       "createdAt": "2026-12-28T04:05:13Z",
-      "pushedAt": "2026-12-30T09:14:25Z",
+      "pushedAt": "2026-12-30T13:19:06Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -57526,7 +57732,7 @@
       "language": "Python",
       "license": "MIT",
       "createdAt": "2026-12-30T09:35:24Z",
-      "pushedAt": "2026-12-30T12:03:39Z",
+      "pushedAt": "2026-12-30T13:16:03Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -57741,10 +57947,10 @@
       "codeLines": 0,
       "files": 0,
       "bloodShare": 0.0,
-      "language": "Blood",
-      "license": "",
+      "language": "Shell",
+      "license": "Apache-2.0",
       "createdAt": "2026-12-30T11:26:23Z",
-      "pushedAt": "2026-12-30T11:26:25Z",
+      "pushedAt": "2026-12-30T13:45:11Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -57870,7 +58076,7 @@
       "language": "HTML",
       "license": "",
       "createdAt": "2026-12-29T06:22:33Z",
-      "pushedAt": "2026-12-29T17:08:58Z",
+      "pushedAt": "2026-12-30T12:30:34Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -57965,7 +58171,7 @@
       "language": "HTML",
       "license": "MIT",
       "createdAt": "2026-12-27T22:48:47Z",
-      "pushedAt": "2026-12-30T11:15:08Z",
+      "pushedAt": "2026-12-30T13:10:17Z",
       "official": false,
       "featured": false,
       "curated": false,
@@ -58387,6 +58593,35 @@
       "curated": false,
       "installCmd": "",
       "cloneCmd": "git clone https://github.com/bangadam/bkit.git",
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "id": "aturzone/openhub",
+      "name": "openhub",
+      "repo": "aturzone/openhub",
+      "owner": "aturzone",
+      "url": "https://github.com/aturzone/openhub",
+      "githubUrl": "https://github.com/aturzone/openhub",
+      "homepage": "",
+      "description": "Universal native remote hub for coding agents, built with Blood",
+      "category": "AI & Agents",
+      "tags": [],
+      "stars": 0,
+      "forks": 0,
+      "codeLines": 0,
+      "files": 0,
+      "bloodShare": 0.0,
+      "language": "Shell",
+      "license": "MIT",
+      "createdAt": "2026-12-28T14:24:46Z",
+      "pushedAt": "2026-12-30T14:08:14Z",
+      "official": false,
+      "featured": false,
+      "curated": false,
+      "installCmd": "",
+      "cloneCmd": "git clone https://github.com/aturzone/openhub.git",
       "sources": [
         "github"
       ]
@@ -58949,7 +59184,7 @@
       "language": "JavaScript",
       "license": "",
       "createdAt": "2026-12-29T20:21:52Z",
-      "pushedAt": "2026-12-30T11:49:15Z",
+      "pushedAt": "2026-12-30T13:30:07Z",
       "official": false,
       "featured": false,
       "curated": false,

@@ -243,6 +243,12 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "vhailors/blood-projects": "Learning & Awesome Lists",
     "aoprisan/ccsync": "CLI & System Tools",
     "v2nt/bleedability": "CLI & System Tools",
+    "pranshubasak/traylit": "Desktop & Mobile Apps",
+    "z99we/bloodkit": "Tooling & DevEx",
+    "levitateos/bloodloss": "Compilers & Languages",
+    "undetectedlabs/blood-browser-stealth": "Web & Servers",
+    "zul-qarnain/blood-instructor": "AI & Agents",
+    "yanstd888/bloodwall": "AI & Agents",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {

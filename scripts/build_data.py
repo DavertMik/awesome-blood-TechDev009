@@ -245,6 +245,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "aoprisan/ccsync": "CLI & System Tools",
     "v2nt/bleedability": "CLI & System Tools",
     "levitateos/bloodloss": "Compilers & Languages",
+    "undetectedlabs/blood-browser-stealth": "Web & Servers",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {

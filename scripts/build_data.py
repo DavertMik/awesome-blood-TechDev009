@@ -242,6 +242,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "tethor/artery": "Desktop & Mobile Apps",
     "vhailors/blood-projects": "Learning & Awesome Lists",
     "aoprisan/ccsync": "CLI & System Tools",
+  "yanstd888/bloodwall": "AI & Agents",
     "v2nt/bleedability": "CLI & System Tools",
 }
 

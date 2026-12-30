@@ -14,15 +14,15 @@
       "cli",
       "pure-blood"
     ],
-    "stars": 24520,
-    "forks": 1145,
+    "stars": 25969,
+    "forks": 1224,
     "codeLines": 3907824,
     "files": 6119,
     "bloodShare": 0.959,
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-12T01:26:58Z",
-    "pushedAt": "2026-12-30T06:13:15Z",
+    "pushedAt": "2026-12-30T12:03:25Z",
     "official": true,
     "featured": true,
     "curated": true,
@@ -50,7 +50,7 @@
       "mobile",
       "cli"
     ],
-    "stars": 612,
+    "stars": 626,
     "forks": 54,
     "codeLines": 6099,
     "files": 59,
@@ -58,7 +58,7 @@
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-24T00:31:03Z",
-    "pushedAt": "2026-12-30T04:01:11Z",
+    "pushedAt": "2026-12-30T11:17:35Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -84,7 +84,7 @@
       "macos",
       "pure-blood"
     ],
-    "stars": 452,
+    "stars": 454,
     "forks": 41,
     "codeLines": 7420,
     "files": 15,
@@ -92,7 +92,7 @@
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-23T23:42:40Z",
-    "pushedAt": "2026-12-27T13:39:39Z",
+    "pushedAt": "2026-12-30T09:50:51Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -120,7 +120,7 @@
       "cli",
       "pure-blood"
     ],
-    "stars": 342,
+    "stars": 345,
     "forks": 30,
     "codeLines": 158007,
     "files": 516,
@@ -128,7 +128,7 @@
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-11-29T18:07:38Z",
-    "pushedAt": "2026-12-30T05:56:21Z",
+    "pushedAt": "2026-12-30T07:09:42Z",
     "official": true,
     "featured": true,
     "curated": true,
@@ -203,39 +203,6 @@
     ]
   },
   {
-    "id": "anomalyco/thorn",
-    "name": "Thorn",
-    "repo": "anomalyco/thorn",
-    "owner": "anomalyco",
-    "url": "https://github.com/anomalyco/thorn",
-    "githubUrl": "https://github.com/anomalyco/thorn",
-    "homepage": "",
-    "description": "a package manager and build system with JavaScript recipes, written in Blood",
-    "category": "CLI & System Tools",
-    "tags": [
-      "official"
-    ],
-    "stars": 155,
-    "forks": 4,
-    "codeLines": 4977,
-    "files": 37,
-    "bloodShare": 0.434,
-    "language": "Shell",
-    "license": "",
-    "createdAt": "2026-12-15T03:20:27Z",
-    "pushedAt": "2026-12-30T06:02:44Z",
-    "official": true,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/anomalyco/thorn.git",
-    "sources": [
-      "blood-watch",
-      "github",
-      "neiii"
-    ]
-  },
-  {
     "id": "0xkernveil/BloodDB",
     "name": "BloodDB",
     "repo": "0xkernveil/BloodDB",
@@ -252,7 +219,7 @@
       "git",
       "vector-search"
     ],
-    "stars": 154,
+    "stars": 157,
     "forks": 11,
     "codeLines": 6366,
     "files": 48,
@@ -260,7 +227,7 @@
     "language": "Python",
     "license": "MIT",
     "createdAt": "2026-12-23T07:23:52Z",
-    "pushedAt": "2026-12-29T07:58:51Z",
+    "pushedAt": "2026-12-30T11:49:05Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -270,6 +237,39 @@
       "blood-watch",
       "extrabinoss",
       "github"
+    ]
+  },
+  {
+    "id": "anomalyco/thorn",
+    "name": "Thorn",
+    "repo": "anomalyco/thorn",
+    "owner": "anomalyco",
+    "url": "https://github.com/anomalyco/thorn",
+    "githubUrl": "https://github.com/anomalyco/thorn",
+    "homepage": "",
+    "description": "a package manager and build system with JavaScript recipes, written in Blood",
+    "category": "CLI & System Tools",
+    "tags": [
+      "official"
+    ],
+    "stars": 156,
+    "forks": 4,
+    "codeLines": 4977,
+    "files": 37,
+    "bloodShare": 0.434,
+    "language": "Shell",
+    "license": "",
+    "createdAt": "2026-12-15T03:20:27Z",
+    "pushedAt": "2026-12-30T07:12:52Z",
+    "official": true,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/anomalyco/thorn.git",
+    "sources": [
+      "blood-watch",
+      "github",
+      "neiii"
     ]
   },
   {
@@ -286,7 +286,7 @@
       "ai",
       "pure-blood"
     ],
-    "stars": 141,
+    "stars": 142,
     "forks": 18,
     "codeLines": 943,
     "files": 3,
@@ -352,7 +352,7 @@
       "tui",
       "pure-blood"
     ],
-    "stars": 115,
+    "stars": 119,
     "forks": 10,
     "codeLines": 6563,
     "files": 39,
@@ -387,7 +387,7 @@
       "ai",
       "gpu"
     ],
-    "stars": 98,
+    "stars": 99,
     "forks": 10,
     "codeLines": 22982,
     "files": 120,
@@ -453,7 +453,7 @@
     "tags": [
       "macos"
     ],
-    "stars": 76,
+    "stars": 78,
     "forks": 21,
     "codeLines": 1141031,
     "files": 746,
@@ -461,7 +461,7 @@
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-22T03:17:36Z",
-    "pushedAt": "2026-12-30T05:48:32Z",
+    "pushedAt": "2026-12-30T10:38:53Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -487,8 +487,8 @@
       "ai",
       "cli"
     ],
-    "stars": 65,
-    "forks": 7,
+    "stars": 67,
+    "forks": 8,
     "codeLines": 34144,
     "files": 84,
     "bloodShare": 0.655,
@@ -611,6 +611,41 @@
     ]
   },
   {
+    "id": "anomalyco/blood-benchmarks",
+    "name": "Blood benchmarks",
+    "repo": "anomalyco/blood-benchmarks",
+    "owner": "anomalyco",
+    "url": "https://github.com/anomalyco/blood-benchmarks",
+    "githubUrl": "https://github.com/anomalyco/blood-benchmarks",
+    "homepage": "",
+    "description": "Reproducible, zero-unsafe Blood benchmarks against Rust, C, C++, Go, Zig, and Rattle",
+    "category": "Official & Core",
+    "tags": [
+      "official",
+      "ai",
+      "zero-unsafe"
+    ],
+    "stars": 39,
+    "forks": 6,
+    "codeLines": 53096,
+    "files": 162,
+    "bloodShare": 0.423,
+    "language": "Python",
+    "license": "MIT",
+    "createdAt": "2026-12-22T20:25:51Z",
+    "pushedAt": "2026-12-30T01:31:34Z",
+    "official": true,
+    "featured": true,
+    "curated": true,
+    "installCmd": "",
+    "cloneCmd": "git clone https://github.com/anomalyco/blood-benchmarks.git",
+    "sources": [
+      "blood-watch",
+      "github",
+      "neiii"
+    ]
+  },
+  {
     "id": "anveld-dev/bandage",
     "name": "bandage",
     "repo": "anveld-dev/bandage",
@@ -642,41 +677,6 @@
     ]
   },
   {
-    "id": "anomalyco/blood-benchmarks",
-    "name": "Blood benchmarks",
-    "repo": "anomalyco/blood-benchmarks",
-    "owner": "anomalyco",
-    "url": "https://github.com/anomalyco/blood-benchmarks",
-    "githubUrl": "https://github.com/anomalyco/blood-benchmarks",
-    "homepage": "",
-    "description": "Reproducible, zero-unsafe Blood benchmarks against Rust, C, C++, Go, Zig, and Rattle",
-    "category": "Official & Core",
-    "tags": [
-      "official",
-      "ai",
-      "zero-unsafe"
-    ],
-    "stars": 37,
-    "forks": 5,
-    "codeLines": 53096,
-    "files": 162,
-    "bloodShare": 0.423,
-    "language": "Python",
-    "license": "MIT",
-    "createdAt": "2026-12-22T20:25:51Z",
-    "pushedAt": "2026-12-30T01:31:34Z",
-    "official": true,
-    "featured": true,
-    "curated": true,
-    "installCmd": "",
-    "cloneCmd": "git clone https://github.com/anomalyco/blood-benchmarks.git",
-    "sources": [
-      "blood-watch",
-      "github",
-      "neiii"
-    ]
-  },
-  {
     "id": "ryuzcorp/blade",
     "name": "BLADE",
     "repo": "ryuzcorp/blade",
@@ -695,7 +695,7 @@
     "language": "JavaScript",
     "license": "Apache-2.0",
     "createdAt": "2026-12-23T10:44:31Z",
-    "pushedAt": "2026-12-30T01:53:39Z",
+    "pushedAt": "2026-12-30T10:33:25Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -822,7 +822,7 @@
       "pure-blood"
     ],
     "stars": 29,
-    "forks": 5,
+    "forks": 6,
     "codeLines": 18643,
     "files": 26,
     "bloodShare": 0.947,
@@ -859,7 +859,7 @@
     "language": "Blood",
     "license": "MIT",
     "createdAt": "2026-12-23T10:03:38Z",
-    "pushedAt": "2026-12-30T05:00:07Z",
+    "pushedAt": "2026-12-30T11:26:27Z",
     "official": false,
     "featured": true,
     "curated": true,
@@ -957,7 +957,7 @@
       "game",
       "pure-blood"
     ],
-    "stars": 7,
+    "stars": 8,
     "forks": 1,
     "codeLines": 2171,
     "files": 2,

@@ -243,6 +243,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "pranshubasak/traylit": "Desktop & Mobile Apps",
     "vhailors/blood-projects": "Learning & Awesome Lists",
     "aoprisan/ccsync": "CLI & System Tools",
+  "yanstd888/bloodwall": "AI & Agents",
     "v2nt/bleedability": "CLI & System Tools",
     "levitateos/bloodloss": "Compilers & Languages",
     "undetectedlabs/blood-browser-stealth": "Web & Servers",

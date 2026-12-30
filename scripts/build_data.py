@@ -246,6 +246,7 @@ COMMUNITY_INCLUDES: dict[str, str] = {
     "v2nt/bleedability": "CLI & System Tools",
     "levitateos/bloodloss": "Compilers & Languages",
     "undetectedlabs/blood-browser-stealth": "Web & Servers",
+    "zul-qarnain/blood-instructor": "AI & Agents",
 }
 
 DESCRIPTION_OVERRIDES: dict[str, str] = {
